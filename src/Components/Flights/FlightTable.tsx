@@ -41,7 +41,7 @@ export default function FlightTable({
             >
                 <table className="fids-table">
                     <caption className="sr-only">
-                        {departures ? "Salidas" : "Arribos"} internacionales de Terminal A ordenados por horario
+                        {departures ? "Salidas internacionales de NTP" : "Arribos internacionales de Terminal A"} por horario
                         efectivo de {departures ? "salida" : "llegada"}. Horarios de Argentina.
                     </caption>
                     <thead>
@@ -83,7 +83,7 @@ export default function FlightTable({
                 <div className="empty-flights">
                     <SearchX size={34} aria-hidden="true" />
                     <p>{emptyMessage}</p>
-                    <span>Terminal A · Probá con otra ventana de tiempo.</span>
+                    <span>{departures ? "NTP" : "Terminal A"} · Probá con otra ventana de tiempo.</span>
                     {filtered && (
                         <button onClick={onReset}>Limpiar filtros</button>
                     )}
