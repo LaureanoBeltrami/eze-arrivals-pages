@@ -35,7 +35,7 @@ export default function AirportHeader({ now, title = "ARRIBOS\nINTERNACIONALES",
                 <p>
                     <span className="live-dot" /> {subtitle}{" "}
                     <span className="title-separator">·</span>{" "}
-                    <strong>{departures ? "NUEVA TERMINAL DE PARTIDAS" : "TERMINAL A"}</strong>
+                    <strong>{departures ? "NUEVA TERMINAL DE PARTIDAS Y FBO" : "TERMINAL A"}</strong>
                 </p>
             </div>
             <div className="airport-clock">

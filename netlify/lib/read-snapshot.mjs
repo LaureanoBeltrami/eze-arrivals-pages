@@ -1,12 +1,12 @@
 import { getStore } from "@netlify/blobs";
 
-export async function readSnapshot(name, terminal) {
+export async function readSnapshot(name, terminals) {
     const snapshot = await getStore({ name, consistency: "strong" })
         .get("current", { type: "json", consistency: "strong" });
     if (!snapshot) return Response.json({ error: "La primera actualización todavía no terminó." }, { status: 503 });
-    const document = terminal ? {
+    const document = terminals ? {
         ...snapshot,
-        flights: snapshot.flights.filter((flight) => flight.terminal?.trim().toUpperCase() === terminal),
+        flights: snapshot.flights.filter((flight) => terminals.includes(flight.terminal?.trim().toUpperCase())),
     } : snapshot;
     return new Response(JSON.stringify(document), {
         headers: {

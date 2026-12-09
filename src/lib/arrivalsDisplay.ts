@@ -8,9 +8,9 @@ export const isTerminalA = (flight: Pick<Flight, "terminal">) =>
     flight.terminal?.trim().toUpperCase() === "A";
 
 export function isBoardFlight(flight: Pick<Flight, "terminal" | "international">, departures: boolean) {
-    return departures
-        ? flight.international && flight.terminal?.trim().toUpperCase() === "NTP"
-        : isTerminalA(flight);
+    if (!departures) return isTerminalA(flight);
+    const terminal = flight.terminal?.trim().toUpperCase();
+    return flight.international && (terminal === "NTP" || terminal === "FBO");
 }
 
 /** Never infer a completed arrival from an expired ETA. TAMS ATA is an actual
