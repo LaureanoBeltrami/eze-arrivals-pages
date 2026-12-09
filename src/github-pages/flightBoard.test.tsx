@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, expect, it, vi } from "vitest";
 
@@ -10,7 +10,7 @@ afterEach(() => {
     vi.unstubAllGlobals();
 });
 
-it("switches to international Terminal A departures, searches by destination, and returns to arrivals", async () => {
+it("switches to international NTP departures, searches by destination, and returns to arrivals", async () => {
     vi.stubEnv("VITE_ARRIVALS_JSON_URL", "/arrivals.json");
     vi.stubEnv("VITE_DEPARTURES_JSON_URL", "/departures.json");
     const scheduled = new Date(Date.now() + 5 * 60_000).toISOString();
@@ -29,7 +29,8 @@ it("switches to international Terminal A departures, searches by destination, an
         destination_city: "Panamá",
         destination_country_code: "PA",
         scheduled_departure: scheduled,
-        terminal: "A",
+        terminal: " ntp ",
+        international: true,
     };
     vi.stubGlobal("fetch", vi.fn(async (url: URL) => ({
         ok: true,
@@ -37,7 +38,11 @@ it("switches to international Terminal A departures, searches by destination, an
             schemaVersion: 1,
             lastSuccessfulSyncAt: new Date().toISOString(),
             flights: url.pathname === "/departures.json"
-                ? [departure, { ...departure, id: "other", flight_number: "CM789", terminal: "NTP" }]
+                ? [
+                    departure,
+                    { ...departure, id: "other-terminal", flight_number: "CM789", terminal: "A" },
+                    { ...departure, id: "domestic", flight_number: "CM987", international: false },
+                ]
                 : [arrival],
         }),
     })));
@@ -50,7 +55,10 @@ it("switches to international Terminal A departures, searches by destination, an
     await user.click(screen.getByRole("button", { name: "Salidas" }));
     expect(await screen.findByText("CM456")).toBeTruthy();
     expect(screen.getByRole("columnheader", { name: "DESTINO" })).toBeTruthy();
+    expect(screen.getByText("NUEVA TERMINAL DE PARTIDAS")).toBeTruthy();
+    expect(within(screen.getByRole("article", { name: "Próximos a despegar" })).getByText("01")).toBeTruthy();
     expect(screen.queryByText("CM789")).toBeNull();
+    expect(screen.queryByText("CM987")).toBeNull();
     expect(screen.queryByText("AR101")).toBeNull();
 
     await user.type(screen.getByRole("textbox", { name: "Buscar vuelo, aerolínea o destino" }), "panama");

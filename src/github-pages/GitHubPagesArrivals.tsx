@@ -4,7 +4,7 @@ import ArrivalsStats from "../Components/Flights/ArrivalsStats";
 import FlightFilters from "../Components/Flights/FlightFilters";
 import FlightSearch from "../Components/Flights/FlightSearch";
 import FlightTable from "../Components/Flights/FlightTable";
-import { arrivalsStats, isTerminalA } from "../lib/arrivalsDisplay";
+import { arrivalsStats, isBoardFlight } from "../lib/arrivalsDisplay";
 import { filterFlights } from "../lib/flights";
 import { time } from "../lib/flightTime";
 import type { RelativeTimeFilter } from "../types/flights";
@@ -41,9 +41,9 @@ function FlightBoard({ departures, onSwitch }: { departures: boolean; onSwitch: 
         return () => globalThis.window.clearInterval(timer);
     }, []);
 
-    const pool = useMemo(() => snapshot.flights.filter(isTerminalA), [snapshot.flights]);
+    const pool = useMemo(() => snapshot.flights.filter((flight) => isBoardFlight(flight, departures)), [snapshot.flights, departures]);
     const visible = useMemo(() => filterFlights(pool, search, now, window), [pool, search, now, window]);
-    const stats = useMemo(() => arrivalsStats(pool, now, departures), [pool, now, departures]);
+    const stats = useMemo(() => arrivalsStats(snapshot.flights, now, departures), [snapshot.flights, now, departures]);
     const fresh =
         !snapshot.syncFailed &&
         snapshot.lastSuccessfulSyncAt !== null &&
@@ -60,7 +60,7 @@ function FlightBoard({ departures, onSwitch }: { departures: boolean; onSwitch: 
             <AirportHeader now={now} departures={departures} title={departures ? "SALIDAS\nINTERNACIONALES" : undefined} />
             <main className="fids-main">
                 <ArrivalsStats {...stats} departures={departures} />
-                <section className="arrivals-board" aria-label={departures ? "Tablero de salidas de Terminal A" : "Tablero de arribos de Terminal A"}>
+                <section className="arrivals-board" aria-label={departures ? "Tablero de salidas de la Nueva Terminal de Partidas" : "Tablero de arribos de Terminal A"}>
                     <div className="board-controls">
                         <FlightFilters value={window} onChange={setWindow} now={now} />
                         <FlightSearch value={search} onChange={setSearch} departures={departures} />
@@ -99,12 +99,12 @@ function FlightBoard({ departures, onSwitch }: { departures: boolean; onSwitch: 
                         relative={window}
                         departures={departures}
                         emptyMessage={departures && fresh && !pool.length
-                            ? "TAMS no informa salidas internacionales para Terminal A."
+                            ? "TAMS no informa salidas internacionales para NTP."
                             : undefined}
                     />
                     <div className="board-summary">
                         <span><strong>{String(visible.length).padStart(2, "0")}</strong> vuelos en la ventana seleccionada</span>
-                        <span>TERMINAL A <span className="summary-dot">·</span> Hora efectiva de {departures ? "salida" : "llegada"}</span>
+                        <span>{departures ? "NTP" : "TERMINAL A"} <span className="summary-dot">·</span> Hora efectiva de {departures ? "salida" : "llegada"}</span>
                     </div>
                 </section>
             </main>
