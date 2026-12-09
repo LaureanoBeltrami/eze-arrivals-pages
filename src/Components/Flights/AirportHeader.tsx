@@ -1,7 +1,8 @@
-﻿import { PlaneLanding } from "lucide-react";
+﻿import { PlaneLanding, PlaneTakeoff } from "lucide-react";
 import { TIMEZONE, time } from "../../lib/flightTime";
 
-export default function AirportHeader({ now, title = "ARRIBOS\nINTERNACIONALES", subtitle = "VUELOS EN TIEMPO REAL" }: { now: number; title?: string; subtitle?: string }) {
+export default function AirportHeader({ now, title = "ARRIBOS\nINTERNACIONALES", subtitle = "VUELOS EN TIEMPO REAL", departures = false }: { now: number; title?: string; subtitle?: string; departures?: boolean }) {
+    const Plane = departures ? PlaneTakeoff : PlaneLanding;
     const date = new Intl.DateTimeFormat("es-AR", {
         timeZone: TIMEZONE,
         weekday: "long",
@@ -13,7 +14,7 @@ export default function AirportHeader({ now, title = "ARRIBOS\nINTERNACIONALES",
         <header className="fids-header">
             <div className="airport-identity">
                 <div className="airport-code">
-                    <PlaneLanding
+                    <Plane
                         aria-hidden="true"
                         size={40}
                         strokeWidth={1.7}

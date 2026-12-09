@@ -8,7 +8,7 @@ import { arrivalsStats, isTerminalA } from "../lib/arrivalsDisplay";
 import { filterFlights } from "../lib/flights";
 import { time } from "../lib/flightTime";
 import type { RelativeTimeFilter } from "../types/flights";
-import { type StaticArrivalsSnapshot } from "./staticArrivals";
+import { departuresAvailable, type StaticArrivalsSnapshot } from "./staticArrivals";
 import { useStaticArrivalsRefresh } from "./useStaticArrivalsRefresh";
 import VisasPage from "./VisasPage";
 
@@ -24,12 +24,17 @@ const emptySnapshot: StaticArrivalsSnapshot = {
 };
 
 export default function GitHubPagesArrivals() {
-    const [view, setView] = useState<"arrivals" | "visas">("arrivals");
+    const [departures, setDepartures] = useState(false);
+    return <FlightBoard key={String(departures)} departures={departures} onSwitch={() => setDepartures(!departures)} />;
+}
+
+function FlightBoard({ departures, onSwitch }: { departures: boolean; onSwitch: () => void }) {
+    const [showVisas, setShowVisas] = useState(false);
     const [window, setWindow] = useState<Exclude<RelativeTimeFilter, null>>("now");
     const [search, setSearch] = useState("");
     const [snapshot, setSnapshot] = useState(emptySnapshot);
     const [now, setNow] = useState(() => Date.now());
-    const { refresh, refreshing, message } = useStaticArrivalsRefresh(setSnapshot);
+    const { message } = useStaticArrivalsRefresh(setSnapshot, departures);
 
     useEffect(() => {
         const timer = globalThis.window.setInterval(() => setNow(Date.now()), 1_000);
@@ -38,7 +43,7 @@ export default function GitHubPagesArrivals() {
 
     const pool = useMemo(() => snapshot.flights.filter(isTerminalA), [snapshot.flights]);
     const visible = useMemo(() => filterFlights(pool, search, now, window), [pool, search, now, window]);
-    const stats = useMemo(() => arrivalsStats(pool, now), [pool, now]);
+    const stats = useMemo(() => arrivalsStats(pool, now, departures), [pool, now, departures]);
     const fresh =
         !snapshot.syncFailed &&
         snapshot.lastSuccessfulSyncAt !== null &&
@@ -49,19 +54,24 @@ export default function GitHubPagesArrivals() {
           ? "DATOS ACTUALIZADOS"
           : "DATOS DESACTUALIZADOS";
 
-    if (view === "visas") return <VisasPage now={now} onBack={() => setView("arrivals")} />;
+    if (showVisas) return <VisasPage now={now} onBack={() => setShowVisas(false)} backLabel={departures ? "Salidas" : "Arribos"} />;
     return (
         <div className="fids-page">
-            <AirportHeader now={now} />
+            <AirportHeader now={now} departures={departures} title={departures ? "SALIDAS\nINTERNACIONALES" : undefined} />
             <main className="fids-main">
-                <ArrivalsStats {...stats} />
-                <section className="arrivals-board" aria-label="Tablero de arribos de Terminal A">
+                <ArrivalsStats {...stats} departures={departures} />
+                <section className="arrivals-board" aria-label={departures ? "Tablero de salidas de Terminal A" : "Tablero de arribos de Terminal A"}>
                     <div className="board-controls">
                         <FlightFilters value={window} onChange={setWindow} now={now} />
-                        <FlightSearch value={search} onChange={setSearch} />
+                        <FlightSearch value={search} onChange={setSearch} departures={departures} />
                         <div className="refresh-control">
                             <div>
-                                <button onClick={() => setView("visas")}>
+                                {departuresAvailable && (
+                                    <button type="button" onClick={onSwitch}>
+                                        {departures ? "Arribos" : "Salidas"}
+                                    </button>
+                                )}
+                                <button onClick={() => setShowVisas(true)}>
                                     Visas
                                 </button>
                                 <a className="dnm-link" href="https://www.dnm.gov.ar/login/" target="_blank" rel="noopener noreferrer" aria-label="Abrir DNM en una pestaña nueva">DNM</a>
@@ -82,10 +92,19 @@ export default function GitHubPagesArrivals() {
                         {snapshot.lastFailedSyncAt && <span> · Último intento fallido: {time(snapshot.lastFailedSyncAt)}</span>}
                     </div>
                     {message && <p className="sync-message" role="alert">{message}</p>}
-                    <FlightTable flights={visible} onReset={() => { setSearch(""); setWindow("now"); }} filtered={!!search || window !== "now"} relative={window} />
+                    <FlightTable
+                        flights={visible}
+                        onReset={() => { setSearch(""); setWindow("now"); }}
+                        filtered={!!search || window !== "now"}
+                        relative={window}
+                        departures={departures}
+                        emptyMessage={departures && fresh && !pool.length
+                            ? "TAMS no informa salidas internacionales para Terminal A."
+                            : undefined}
+                    />
                     <div className="board-summary">
                         <span><strong>{String(visible.length).padStart(2, "0")}</strong> vuelos en la ventana seleccionada</span>
-                        <span>TERMINAL A <span className="summary-dot">·</span> Hora efectiva de llegada</span>
+                        <span>TERMINAL A <span className="summary-dot">·</span> Hora efectiva de {departures ? "salida" : "llegada"}</span>
                     </div>
                 </section>
             </main>

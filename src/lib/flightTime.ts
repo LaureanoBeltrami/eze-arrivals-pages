@@ -23,6 +23,9 @@ export const time = (value: string | null) =>
     value && Number.isFinite(Date.parse(value))
         ? clockFormatter.format(new Date(value))
         : "—";
+type FlightTimes = Pick<Flight, "estimated_arrival" | "scheduled_arrival"> &
+    Partial<Pick<Flight, "provider_status" | "actual_arrival_time" | "scheduled_departure" | "estimated_departure" | "actual_departure_time">>;
+
 /** ATA is used only after TAMS explicitly reports the ATE operational state. */
 export function displayedArrivalTime(
     flight: Pick<Flight, "estimated_arrival" | "scheduled_arrival"> &
@@ -34,6 +37,14 @@ export function displayedArrivalTime(
         ? actual
         : flight.estimated_arrival ?? flight.scheduled_arrival;
 }
+export function displayedFlightTime(flight: FlightTimes): string | null {
+    if (!flight.scheduled_departure) return displayedArrivalTime(flight);
+    const actual = flight.provider_status === "PAR" ? flight.actual_departure_time : null;
+    return actual && Number.isFinite(Date.parse(actual))
+        ? actual
+        : flight.estimated_departure ?? flight.scheduled_departure;
+}
+
 export const operationalDate = (now: number) => dateFormatter.format(now);
 
 export const relativeTimeOptions: {
@@ -58,11 +69,13 @@ export interface TimeWindow {
 }
 
 /** Absolute milliseconds; ISO timestamps include their UTC offset. */
-export function getEffectiveArrivalTime(
-    flight: Pick<Flight, "estimated_arrival" | "scheduled_arrival"> &
-    Partial<Pick<Flight, "provider_status" | "actual_arrival_time">>,
-): number {
+export function getEffectiveArrivalTime(flight: FlightTimes): number {
     const displayed = displayedArrivalTime(flight);
+    return displayed ? Date.parse(displayed) : NaN;
+}
+
+export function getEffectiveFlightTime(flight: FlightTimes): number {
+    const displayed = displayedFlightTime(flight);
     return displayed ? Date.parse(displayed) : NaN;
 }
 
@@ -80,13 +93,12 @@ export function getRelativeTimeWindow(
 
 /** Both endpoints are inclusive, including exactly "now". */
 export function isFlightWithinRelativeWindow(
-    flight: Pick<Flight, "estimated_arrival" | "scheduled_arrival"> &
-    Partial<Pick<Flight, "provider_status" | "actual_arrival_time">>,
+    flight: FlightTimes,
     window: TimeWindow | null,
 ): boolean {
     if (!window) return true;
-    const arrival = getEffectiveArrivalTime(flight);
-    return arrival >= window.start && arrival <= window.end;
+    const instant = getEffectiveFlightTime(flight);
+    return instant >= window.start && instant <= window.end;
 }
 
 export function formatTimeWindow(window: TimeWindow): string {

@@ -2,18 +2,21 @@
 export default function FlightSearch({
     value,
     onChange,
+    departures = false,
 }: {
     value: string;
+    departures?: boolean;
     onChange: (value: string) => void;
 }) {
+    const label = departures ? "Buscar vuelo, aerolínea o destino" : "Buscar vuelo, aerolínea u origen";
     return (
         <div className="flight-search">
             <Search size={22} aria-hidden="true" />
             <input
-                aria-label="Buscar vuelo, aerolínea u origen"
+                aria-label={label}
                 value={value}
                 onChange={(event) => onChange(event.target.value)}
-                placeholder="Buscar vuelo, aerolínea u origen..."
+                placeholder={`${label}...`}
             />
             {value && (
                 <button

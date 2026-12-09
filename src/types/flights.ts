@@ -5,7 +5,10 @@ export type FlightStatus =
     | "approaching"
     | "landed"
     | "arrived"
-    | "cancelled";
+    | "cancelled"
+    | "departed"
+    | "boarding"
+    | "gate_closed";
 export interface Flight {
     // The standalone snapshot uses the provider's stable identifier.
     id: number | string;
@@ -23,7 +26,14 @@ export interface Flight {
     origin_country: string | null;
     origin_country_code: string;
     destination_airport_iata: string;
-    scheduled_arrival: string;
+    destination_city?: string | null;
+    destination_country?: string | null;
+    destination_country_code?: string | null;
+    scheduled_departure?: string | null;
+    estimated_departure?: string | null;
+    previous_estimated_departure?: string | null;
+    actual_departure_time?: string | null;
+    scheduled_arrival: string | null;
     estimated_arrival: string | null;
     previous_estimated_arrival: string | null;
     actual_landing_time: string | null;

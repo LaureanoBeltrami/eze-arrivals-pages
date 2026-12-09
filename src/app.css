@@ -295,6 +295,7 @@
     display: flex;
     align-items: center;
     gap: 14px;
+    flex-wrap: wrap;
 }
 .refresh-control button {
     display: flex;
@@ -527,12 +528,14 @@
     border-radius: 50%;
     flex-shrink: 0;
 }
+.status-departed,
 .status-landed,
 .status-arrived {
     color: #53e6a5;
     background: #25453f;
     border-color: #386355;
 }
+.status-boarding,
 .status-in_air,
 .status-approaching {
     color: #64b6ff;
@@ -891,7 +894,7 @@
     .window-range { font-size: 11px; }
     .flight-search input { height: 48px; font-size: 16px; padding-left: 38px; padding-right: 44px; }
     .flight-search > svg { left: 10px; width: 19px; }
-    .refresh-control > div { gap: 8px; flex-wrap: nowrap; }
+    .refresh-control > div { gap: 8px; }
     .refresh-control button { min-height: 48px; padding: 10px; gap: 6px; font-size: 13px; flex-shrink: 0; }
     .refresh-control time { font-size: 11px; text-align: right; min-width: 0; }
     .refresh-control > span { font-size: 11px; margin-top: 8px; }

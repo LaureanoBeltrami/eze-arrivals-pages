@@ -9,24 +9,26 @@ export const isTerminalA = (flight: Pick<Flight, "terminal">) =>
 
 /** Never infer a completed arrival from an expired ETA. TAMS ATA is an actual
  * arrival timestamp, not a separately verified touchdown timestamp. */
-export function arrivalsStats(flights: Flight[], now: number) {
+export function arrivalsStats(flights: Flight[], now: number, departures = false) {
     const terminalA = flights.filter(isTerminalA);
     const nextHour = getRelativeTimeWindow("+1h", now)!;
     const lastHour = getRelativeTimeWindow("-1h", now)!;
     return {
         upcoming: terminalA.filter(
             (flight) =>
-                !["landed", "arrived", "cancelled"].includes(
+                !["landed", "arrived", "departed", "cancelled"].includes(
                     flight.status ?? "",
                 ) &&
                 !flight.actual_landing_time &&
                 !flight.actual_arrival_time &&
+                !flight.actual_departure_time &&
                 isFlightWithinRelativeWindow(flight, nextHour),
         ).length,
         landed: terminalA.filter((flight) => {
             if (flight.status === "cancelled") return false;
-            const actual =
-                flight.actual_landing_time ?? flight.actual_arrival_time;
+            const actual = departures
+                ? flight.actual_departure_time
+                : flight.actual_landing_time ?? flight.actual_arrival_time;
             if (!actual) return false;
             const instant = Date.parse(actual);
             return instant >= lastHour.start && instant <= lastHour.end;

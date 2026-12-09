@@ -151,3 +151,27 @@ test("refuses failed or stale candidates and emits metrics without flight conten
     assert.deepEqual(metrics, { publication: "candidate_not_successful", requests: 2, received: 3, international: 1, duplicates: 1, ignored: 1, domestic: 1, errors: 0, stale: 0, retainedMissing: 0 });
     assert.equal(JSON.stringify(metrics).includes("EZE:501"), false);
 });
+
+test("reads departures as a separate movement with destination and actual departure data", async () => {
+    const requests = [];
+    const fetcher = async (url) => {
+        requests.push(url.searchParams.get("movtp"));
+        return response([
+            row({ ID_REMARK: "PAR", DT_ATDA: "2026-10-12T10:23:00" }),
+            row({ ID_OP_FLIGHT: 502, ID_ARPT_DEST_ORIG: "AEP" }),
+        ]);
+    };
+    const { document, report } = await synchronizeTams({ fetcher, airports, now, movement: "P" });
+    assert.deepEqual(requests, ["P", "P"]);
+    assert.equal(report.international, 1);
+    const [departure] = document.flights;
+    assert.equal(departure.provider_flight_id, "EZE:P:501");
+    assert.equal(departure.origin_airport_iata, "EZE");
+    assert.equal(departure.destination_airport_iata, "PTY");
+    assert.equal(departure.destination_country_code, "PA");
+    assert.equal(departure.scheduled_departure, "2026-10-12T13:00:00.000Z");
+    assert.equal(departure.estimated_departure, "2026-10-12T13:15:00.000Z");
+    assert.equal(departure.actual_departure_time, "2026-10-12T13:23:00.000Z");
+    assert.equal(departure.actual_arrival_time, null);
+    assert.equal(departure.status, "departed");
+});

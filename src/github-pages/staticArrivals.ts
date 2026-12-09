@@ -3,8 +3,11 @@ import type { Flight } from "../types/flights";
 
 const DATA_BRANCH_URL = "https://raw.githubusercontent.com/LaureanoBeltrami/eze-arrivals-pages/data/public/data/arrivals.json";
 
-export function staticArrivalsUrl(): URL {
-    const configured = import.meta.env.VITE_ARRIVALS_JSON_URL;
+export const departuresAvailable = Boolean(import.meta.env.VITE_DEPARTURES_JSON_URL);
+
+export function staticArrivalsUrl(departures = false): URL {
+    const configured = departures ? import.meta.env.VITE_DEPARTURES_JSON_URL : import.meta.env.VITE_ARRIVALS_JSON_URL;
+    if (departures && !configured) throw new Error("No departures snapshot URL configured");
     return new URL(configured || DATA_BRANCH_URL, globalThis.location.href);
 }
 
@@ -42,8 +45,9 @@ function isStaticArrivalsDocument(value: unknown): value is StaticArrivalsDocume
 export async function loadStaticArrivals(
     fetcher: typeof fetch = fetch,
     previousLastUpdate: string | null = null,
+    departures = false,
 ): Promise<StaticArrivalsSnapshot> {
-    const response = await fetcher(staticArrivalsUrl(), {
+    const response = await fetcher(staticArrivalsUrl(departures), {
         // This is one read of the shared Netlify snapshot every five minutes.
         // Do not let an old browser/CDN response postpone a newly completed
         // central refresh for another full interval.

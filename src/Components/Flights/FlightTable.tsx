@@ -1,22 +1,26 @@
 import { ArrowDown, SearchX } from "lucide-react";
 import type { Flight } from "../../types/flights";
 import FlightRow from "./FlightRow";
-import { displayedArrivalTime } from "../../lib/flightTime";
+import { displayedFlightTime } from "../../lib/flightTime";
 export default function FlightTable({
     flights,
     onReset,
     filtered,
     relative,
+    departures = false,
+    emptyMessage = "No hay vuelos que coincidan con los filtros.",
 }: {
     flights: Flight[];
     onReset: () => void;
     filtered: boolean;
     relative: string;
+    departures?: boolean;
+    emptyMessage?: string;
 }) {
     const direction = relative.startsWith("-") ? -1 : 1;
     const orderedFlights = [...flights].sort((a, b) => {
-        const aDisplayed = displayedArrivalTime(a);
-        const bDisplayed = displayedArrivalTime(b);
+        const aDisplayed = displayedFlightTime(a);
+        const bDisplayed = displayedFlightTime(b);
         const aTime = aDisplayed ? Date.parse(aDisplayed) : NaN;
         const bTime = bDisplayed ? Date.parse(bDisplayed) : NaN;
         if (Number.isFinite(aTime) && Number.isFinite(bTime)) {
@@ -33,12 +37,12 @@ export default function FlightTable({
                 scroll-region=""
                 tabIndex={0}
                 role="region"
-                aria-label="Tabla de arribos internacionales"
+                aria-label={departures ? "Tabla de salidas internacionales" : "Tabla de arribos internacionales"}
             >
                 <table className="fids-table">
                     <caption className="sr-only">
-                        Arribos internacionales de Terminal A ordenados por horario
-                        efectivo de llegada. Horarios de Argentina.
+                        {departures ? "Salidas" : "Arribos"} internacionales de Terminal A ordenados por horario
+                        efectivo de {departures ? "salida" : "llegada"}. Horarios de Argentina.
                     </caption>
                     <thead>
                         <tr>
@@ -46,7 +50,7 @@ export default function FlightTable({
                                 "HORA",
                                 "VUELO",
                                 "AEROLÍNEA",
-                                "ORIGEN",
+                                departures ? "DESTINO" : "ORIGEN",
                                 "PROGRAMADO",
                                 "ESTIMADO",
                                 "TERMINAL",
@@ -78,7 +82,7 @@ export default function FlightTable({
             {!flights.length && (
                 <div className="empty-flights">
                     <SearchX size={34} aria-hidden="true" />
-                    <p>No hay vuelos que coincidan con los filtros.</p>
+                    <p>{emptyMessage}</p>
                     <span>Terminal A · Probá con otra ventana de tiempo.</span>
                     {filtered && (
                         <button onClick={onReset}>Limpiar filtros</button>
