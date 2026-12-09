@@ -9,7 +9,7 @@ type VisaSource = { source: string; sourcePages: number; visas: Visa[]; observat
 
 const compact = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
-export default function VisasPage({ now, onBack }: { now: number; onBack: () => void }) {
+export default function VisasPage({ now, onBack, backLabel = "Arribos" }: { now: number; onBack: () => void; backLabel?: string }) {
     const [data, setData] = useState<VisaSource | null>(null);
     const [search, setSearch] = useState("");
     const [selected, setSelected] = useState<Visa | null>(null);
@@ -22,7 +22,7 @@ export default function VisasPage({ now, onBack }: { now: number; onBack: () => 
                 <div className="board-controls visa-controls">
                     <div className="visa-heading"><h2>LISTADO DE PAÍSES Y RÉGIMEN DE VISAS</h2><p>{data?.source ?? "Cargando fuente oficial…"}</p><p role="note">Referencia documental del 19/03/2026. Antes de tomar decisiones migratorias, corroborar vigencia y excepciones en los sistemas y normativa oficiales.</p></div>
                     <label className="flight-search"><Search size={20} aria-hidden="true" /><input autoFocus value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Buscar país, nacionalidad o código" aria-label="Buscar país, nacionalidad o código" />{search && <button onClick={() => setSearch("")} aria-label="Limpiar búsqueda"><X size={18} /></button>}</label>
-                    <button className="visa-back" onClick={onBack}>Arribos</button>
+                    <button className="visa-back" onClick={onBack}>{backLabel}</button>
                 </div>
                 <div className="table-scroll" tabIndex={0}>
                     <table className="fids-table visas-table"><thead><tr><th>PAÍS</th><th>CÓD.</th><th>CAPITAL</th><th>TA.</th><th>DIP.</th><th>OF.</th><th>CONTINENTE</th><th>NACIONALIDAD</th><th>OBS.</th></tr></thead><tbody>

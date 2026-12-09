@@ -1,5 +1,5 @@
 ﻿import type { Flight } from "../../types/flights";
-import { displayedArrivalTime, time } from "../../lib/flightTime";
+import { displayedFlightTime, time } from "../../lib/flightTime";
 import CountryFlag from "./CountryFlag";
 import AirlineLogo from "./AirlineLogo";
 import FlightStatusBadge from "./FlightStatusBadge";
@@ -10,13 +10,16 @@ export default function FlightRow({
 }: {
     flight: Flight;
 }) {
+    const departure = !!f.scheduled_departure;
+    const city = departure ? f.destination_city : f.origin_city;
+    const previousEstimate = departure ? f.previous_estimated_departure : f.previous_estimated_arrival;
     const trackingUrl = flightAwareTrackingUrl(f.aircraft_registration);
     const registration = f.aircraft_registration?.trim().toUpperCase() || null;
 
     return (
         <tr>
             <td className="effective-time">
-                {time(displayedArrivalTime(f))}
+                {time(displayedFlightTime(f))}
             </td>
             <td>
                 <div className="flight-identity">
@@ -48,25 +51,25 @@ export default function FlightRow({
             <td>
                 <div className="flight-origin">
                     <CountryFlag
-                        code={f.origin_country_code}
-                        country={f.origin_country}
+                        code={departure ? f.destination_country_code ?? "" : f.origin_country_code}
+                        country={departure ? f.destination_country ?? null : f.origin_country}
                     />
-                    <strong>{f.origin_airport_iata ?? "—"}</strong>
-                    {f.origin_city && (
-                        <span className="origin-city">{f.origin_city}</span>
+                    <strong>{(departure ? f.destination_airport_iata : f.origin_airport_iata) ?? "—"}</strong>
+                    {city && (
+                        <span className="origin-city">{city}</span>
                     )}
                 </div>
             </td>
-            <td className="schedule-time">{time(f.scheduled_arrival)}</td>
+            <td className="schedule-time">{time(departure ? f.scheduled_departure ?? null : f.scheduled_arrival)}</td>
             <td
                 className="estimate-time"
                 title={
-                    f.previous_estimated_arrival
-                        ? `ETA anterior: ${time(f.previous_estimated_arrival)}`
+                    previousEstimate
+                        ? `${departure ? "ETD" : "ETA"} anterior: ${time(previousEstimate)}`
                         : undefined
                 }
             >
-                {time(f.estimated_arrival)}
+                {time(departure ? f.estimated_departure ?? null : f.estimated_arrival)}
             </td>
             <td className="terminal-cell">
                 {f.terminal?.trim().toUpperCase() ?? "—"}

@@ -1,6 +1,6 @@
 import type { Flight, RelativeTimeFilter } from "../types/flights";
 import {
-    getEffectiveArrivalTime,
+    getEffectiveFlightTime,
     getRelativeTimeWindow,
     isFlightWithinRelativeWindow,
 } from "./flightTime";
@@ -12,6 +12,9 @@ export const labels = {
     landed: "ATERRIZADO",
     arrived: "ARRIBADO",
     cancelled: "CANCELADO",
+    departed: "DESPEGÓ",
+    boarding: "EMBARCANDO",
+    gate_closed: "PUERTA CERRADA",
 };
 export const normalize = (value: string | null) =>
     (value ?? "")
@@ -26,16 +29,17 @@ export function filterFlights(
 ) {
     const query = normalize(search.trim());
     const window = getRelativeTimeWindow(relative, now);
-    const sortTime = getEffectiveArrivalTime;
+    const sortTime = getEffectiveFlightTime;
     const direction = relative.startsWith("-") ? -1 : 1;
     return flights
         .filter((flight) => {
+            const airport = flight.scheduled_departure
+                ? [flight.destination_airport_iata, flight.destination_city ?? null]
+                : [flight.origin_airport_iata, flight.origin_city, flight.origin_name ?? null];
             const match = [
                 flight.flight_number,
                 flight.airline_name,
-                flight.origin_airport_iata,
-                flight.origin_city,
-                flight.origin_name ?? null,
+                ...airport,
             ].some((value) => normalize(value).includes(query));
             return match && isFlightWithinRelativeWindow(flight, window);
         })

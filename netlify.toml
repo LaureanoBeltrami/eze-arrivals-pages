@@ -1,5 +1,5 @@
 [build]
-  command = "PAGES_BASE=/ VITE_ARRIVALS_JSON_URL=/.netlify/functions/arrivals npm run build"
+  command = "PAGES_BASE=/ VITE_ARRIVALS_JSON_URL=/.netlify/functions/arrivals VITE_DEPARTURES_JSON_URL=/.netlify/functions/departures npm run build"
   publish = "dist"
   functions = "netlify/functions"
 

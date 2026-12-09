@@ -10,12 +10,13 @@ async function airports() {
 }
 
 /** Fetches and validates TAMS once. It never exposes an unvalidated provider response. */
-export async function createTamsSnapshot(fetcher = fetch, previous = emptySnapshot) {
+export async function createTamsSnapshot(fetcher = fetch, previous = emptySnapshot, movement = "A") {
     try {
         const { document, report } = await synchronizeTams({
             fetcher,
             airports: await airports(),
             previous,
+            movement,
             now: new Date().toISOString(),
         });
         return { document, report, failed: false };

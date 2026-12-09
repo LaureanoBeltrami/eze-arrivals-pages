@@ -35,16 +35,25 @@ test("Pages workflow remains manual and builds the project URL", async () => {
     assert.doesNotMatch(workflow, /secrets\./i);
 });
 
-test("Netlify uses one scheduled server refresh and a shared snapshot endpoint", async () => {
-    const [config, refresher, reader] = await Promise.all([
-        readFile(new URL("../../netlify.toml", import.meta.url), "utf8"),
-        readFile(new URL("../../netlify/functions/refresh-arrivals.mjs", import.meta.url), "utf8"),
-        readFile(new URL("../../netlify/functions/arrivals.mjs", import.meta.url), "utf8"),
-    ]);
+test("Netlify uses independent scheduled refreshes and shared snapshot endpoints", async () => {
+    const paths = [
+        "netlify.toml", "netlify/functions/refresh-arrivals.mjs", "netlify/functions/arrivals.mjs",
+        "netlify/functions/refresh-departures.mjs", "netlify/functions/departures.mjs",
+        "netlify/lib/refresh-snapshot.mjs", "netlify/lib/read-snapshot.mjs",
+    ];
+    const [config, refreshArrivals, arrivals, refreshDepartures, departures, writer, reader] =
+        await Promise.all(paths.map((path) => readFile(new URL(`../../${path}`, import.meta.url), "utf8")));
     assert.match(config, /VITE_ARRIVALS_JSON_URL=\/.netlify\/functions\/arrivals/);
-    assert.match(refresher, /schedule: "\*\/5 \* \* \* \*"/);
-    assert.match(refresher, /createTamsSnapshot/);
-    assert.match(refresher, /setJSON\("current"/);
+    assert.match(config, /VITE_DEPARTURES_JSON_URL=\/.netlify\/functions\/departures/);
+    for (const refresher of [refreshArrivals, refreshDepartures]) {
+        assert.match(refresher, /schedule: "\*\/5 \* \* \* \*"/);
+    }
+    assert.match(refreshArrivals, /refreshSnapshot\("eze-arrivals", "A"\)/);
+    assert.match(refreshDepartures, /refreshSnapshot\("eze-departures", "P"\)/);
+    assert.match(arrivals, /readSnapshot\("eze-arrivals"\)/);
+    assert.match(departures, /readSnapshot\("eze-departures", "A"\)/);
+    assert.match(writer, /createTamsSnapshot/);
+    assert.match(writer, /setJSON\("current"/);
     assert.match(reader, /get\("current"/);
     assert.doesNotMatch(reader, /api\.tams\.com\.ar/);
 });

@@ -16,6 +16,7 @@ function delayUntilSharedRefresh(): number {
 /** Reads only the published JSON snapshot; it never calls the provider. */
 export function useStaticArrivalsRefresh(
     onSnapshot: (snapshot: StaticArrivalsSnapshot) => void,
+    departures = false,
 ) {
     const [refreshing, setRefreshing] = useState(false);
     const [message, setMessage] = useState<string | null>(null);
@@ -28,10 +29,10 @@ export function useStaticArrivalsRefresh(
         setRefreshing(true);
         setMessage(null);
         try {
-            const snapshot = await loadStaticArrivals(fetch, lastSuccessfulUpdate.current);
+            const snapshot = await loadStaticArrivals(fetch, lastSuccessfulUpdate.current, departures);
             const changed = snapshot.lastUpdate !== lastSuccessfulUpdate.current;
-                lastSuccessfulUpdate.current = snapshot.lastUpdate;
-                onSnapshot(snapshot);
+            lastSuccessfulUpdate.current = snapshot.lastUpdate;
+            onSnapshot(snapshot);
             return changed;
         } catch {
             setMessage("No se pudieron actualizar los datos publicados.");
@@ -40,16 +41,18 @@ export function useStaticArrivalsRefresh(
             busy.current = false;
             setRefreshing(false);
         }
-    }, [onSnapshot]);
+    }, [onSnapshot, departures]);
 
     useEffect(() => {
         void refresh();
         let timer: number;
+        let active = true;
         const scheduleSharedRefresh = () => {
             timer = globalThis.window.setTimeout(async () => {
                 const retryDeadline = Date.now() + SHARED_REFRESH_RETRY_WINDOW_MS;
                 const readUntilChanged = async () => {
                     const changed = await refresh();
+                    if (!active) return;
                     if (!changed && Date.now() < retryDeadline) {
                         timer = globalThis.window.setTimeout(() => void readUntilChanged(), SHARED_REFRESH_RETRY_MS);
                         return;
@@ -69,6 +72,7 @@ export function useStaticArrivalsRefresh(
         document.addEventListener("visibilitychange", refreshWhenVisible);
         globalThis.window.addEventListener("focus", refreshOnFocus);
         return () => {
+            active = false;
             globalThis.window.clearTimeout(timer);
             document.removeEventListener("visibilitychange", refreshWhenVisible);
             globalThis.window.removeEventListener("focus", refreshOnFocus);
