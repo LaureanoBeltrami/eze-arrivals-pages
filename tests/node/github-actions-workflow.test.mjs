@@ -51,7 +51,7 @@ test("Netlify uses independent scheduled refreshes and shared snapshot endpoints
     assert.match(refreshArrivals, /refreshSnapshot\("eze-arrivals", "A"\)/);
     assert.match(refreshDepartures, /refreshSnapshot\("eze-departures", "P"\)/);
     assert.match(arrivals, /readSnapshot\("eze-arrivals"\)/);
-    assert.match(departures, /readSnapshot\("eze-departures", "NTP"\)/);
+    assert.match(departures, /readSnapshot\("eze-departures", \["NTP", "FBO"\]\)/);
     assert.match(writer, /createTamsSnapshot/);
     assert.match(writer, /setJSON\("current"/);
     assert.match(reader, /get\("current"/);

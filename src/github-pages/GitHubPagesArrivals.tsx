@@ -60,7 +60,7 @@ function FlightBoard({ departures, onSwitch }: { departures: boolean; onSwitch: 
             <AirportHeader now={now} departures={departures} title={departures ? "SALIDAS\nINTERNACIONALES" : undefined} />
             <main className="fids-main">
                 <ArrivalsStats {...stats} departures={departures} />
-                <section className="arrivals-board" aria-label={departures ? "Tablero de salidas de la Nueva Terminal de Partidas" : "Tablero de arribos de Terminal A"}>
+                <section className="arrivals-board" aria-label={departures ? "Tablero de salidas de NTP y FBO" : "Tablero de arribos de Terminal A"}>
                     <div className="board-controls">
                         <FlightFilters value={window} onChange={setWindow} now={now} />
                         <FlightSearch value={search} onChange={setSearch} departures={departures} />
@@ -99,12 +99,12 @@ function FlightBoard({ departures, onSwitch }: { departures: boolean; onSwitch: 
                         relative={window}
                         departures={departures}
                         emptyMessage={departures && fresh && !pool.length
-                            ? "TAMS no informa salidas internacionales para NTP."
+                            ? "TAMS no informa salidas internacionales para NTP ni FBO."
                             : undefined}
                     />
                     <div className="board-summary">
                         <span><strong>{String(visible.length).padStart(2, "0")}</strong> vuelos en la ventana seleccionada</span>
-                        <span>{departures ? "NTP" : "TERMINAL A"} <span className="summary-dot">·</span> Hora efectiva de {departures ? "salida" : "llegada"}</span>
+                        <span>{departures ? "NTP Y FBO" : "TERMINAL A"} <span className="summary-dot">·</span> Hora efectiva de {departures ? "salida" : "llegada"}</span>
                     </div>
                 </section>
             </main>

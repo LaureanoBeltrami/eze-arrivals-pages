@@ -10,7 +10,7 @@ afterEach(() => {
     vi.unstubAllGlobals();
 });
 
-it("switches to international NTP departures, searches by destination, and returns to arrivals", async () => {
+it("switches to international NTP and FBO departures, searches by destination, and returns to arrivals", async () => {
     vi.stubEnv("VITE_ARRIVALS_JSON_URL", "/arrivals.json");
     vi.stubEnv("VITE_DEPARTURES_JSON_URL", "/departures.json");
     const scheduled = new Date(Date.now() + 5 * 60_000).toISOString();
@@ -40,8 +40,9 @@ it("switches to international NTP departures, searches by destination, and retur
             flights: url.pathname === "/departures.json"
                 ? [
                     departure,
+                    { ...departure, id: "fbo", flight_number: "LV456", terminal: " fbo " },
                     { ...departure, id: "other-terminal", flight_number: "CM789", terminal: "A" },
-                    { ...departure, id: "domestic", flight_number: "CM987", international: false },
+                    { ...departure, id: "domestic", flight_number: "CM987", terminal: "FBO", international: false },
                 ]
                 : [arrival],
         }),
@@ -55,8 +56,10 @@ it("switches to international NTP departures, searches by destination, and retur
     await user.click(screen.getByRole("button", { name: "Salidas" }));
     expect(await screen.findByText("CM456")).toBeTruthy();
     expect(screen.getByRole("columnheader", { name: "DESTINO" })).toBeTruthy();
-    expect(screen.getByText("NUEVA TERMINAL DE PARTIDAS")).toBeTruthy();
-    expect(within(screen.getByRole("article", { name: "Próximos a despegar" })).getByText("01")).toBeTruthy();
+    expect(screen.getByText("NUEVA TERMINAL DE PARTIDAS Y FBO")).toBeTruthy();
+    expect(within(screen.getByRole("article", { name: "Próximos a despegar" })).getByText("02")).toBeTruthy();
+    const fboRow = screen.getByRole("row", { name: /LV456/ });
+    expect(within(fboRow).getByRole("cell", { name: "FBO" })).toBeTruthy();
     expect(screen.queryByText("CM789")).toBeNull();
     expect(screen.queryByText("CM987")).toBeNull();
     expect(screen.queryByText("AR101")).toBeNull();

@@ -11,6 +11,7 @@ export default function FlightRow({
     flight: Flight;
 }) {
     const departure = !!f.scheduled_departure;
+    const terminal = f.terminal?.trim().toUpperCase() ?? "—";
     const city = departure ? f.destination_city : f.origin_city;
     const previousEstimate = departure ? f.previous_estimated_departure : f.previous_estimated_arrival;
     const trackingUrl = flightAwareTrackingUrl(f.aircraft_registration);
@@ -72,7 +73,7 @@ export default function FlightRow({
                 {time(departure ? f.estimated_departure ?? null : f.estimated_arrival)}
             </td>
             <td className="terminal-cell">
-                {f.terminal?.trim().toUpperCase() ?? "—"}
+                {departure && terminal === "FBO" ? <span className="terminal-fbo">FBO</span> : terminal}
             </td>
             <td className="stand-cell">{f.stand?.trim() || "—"}</td>
             <td className="pax-cell" title="Pasajeros informados por TAMS">
