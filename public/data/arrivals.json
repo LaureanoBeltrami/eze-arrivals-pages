@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulSyncAt": "2026-12-19T21:51:33.863Z",
-  "lastFlightChangeAt": "2026-12-19T21:51:33.863Z",
+  "lastSuccessfulSyncAt": "2026-12-20T00:21:17.175Z",
+  "lastFlightChangeAt": "2026-12-20T00:21:17.175Z",
   "lastFailedSyncAt": null,
   "syncFailed": false,
   "flights": [
@@ -33,7 +33,7 @@
       "tams_sap_pax": 3,
       "status": "scheduled",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8749569",
@@ -183,7 +183,7 @@
       "tams_sap_pax": null,
       "status": "cancelled",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8749593",
@@ -214,36 +214,6 @@
       "status": "landed",
       "international": true,
       "last_provider_update": "2026-12-19T18:52:26.058Z"
-    },
-    {
-      "id": "EZE:8749595",
-      "provider": "tams",
-      "provider_flight_id": "EZE:8749595",
-      "flight_number": "IB0103",
-      "airline_name": "IBERIA",
-      "airline_iata": "IB",
-      "airline_icao": null,
-      "provider_status": "ATE",
-      "origin_name": null,
-      "origin_airport_iata": "MAD",
-      "origin_airport_icao": null,
-      "origin_city": null,
-      "origin_country": null,
-      "origin_country_code": "ES",
-      "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-18T11:40:00.000Z",
-      "estimated_arrival": "2026-12-18T11:41:00.000Z",
-      "previous_estimated_arrival": null,
-      "actual_landing_time": null,
-      "actual_arrival_time": "2026-12-18T11:13:00.000Z",
-      "aircraft_registration": "ECNVR",
-      "terminal": "A",
-      "gate": null,
-      "stand": "16",
-      "tams_sap_pax": 340,
-      "status": "landed",
-      "international": true,
-      "last_provider_update": "2026-12-19T08:37:32.962Z"
     },
     {
       "id": "EZE:8749596",
@@ -483,7 +453,7 @@
       "tams_sap_pax": 158,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8749628",
@@ -513,7 +483,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8749629",
@@ -636,36 +606,6 @@
       "last_provider_update": "2026-12-19T18:52:26.058Z"
     },
     {
-      "id": "EZE:8749639",
-      "provider": "tams",
-      "provider_flight_id": "EZE:8749639",
-      "flight_number": "LH510",
-      "airline_name": "LUFTHANSA",
-      "airline_iata": "LH",
-      "airline_icao": null,
-      "provider_status": "ATE",
-      "origin_name": null,
-      "origin_airport_iata": "FRA",
-      "origin_airport_icao": null,
-      "origin_city": null,
-      "origin_country": null,
-      "origin_country_code": "DE",
-      "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-18T10:55:00.000Z",
-      "estimated_arrival": "2026-12-18T10:15:00.000Z",
-      "previous_estimated_arrival": null,
-      "actual_landing_time": null,
-      "actual_arrival_time": "2026-12-18T10:28:00.000Z",
-      "aircraft_registration": "DABYU",
-      "terminal": "A",
-      "gate": null,
-      "stand": "15",
-      "tams_sap_pax": 360,
-      "status": "landed",
-      "international": true,
-      "last_provider_update": "2026-12-19T08:37:32.962Z"
-    },
-    {
       "id": "EZE:8749640",
       "provider": "tams",
       "provider_flight_id": "EZE:8749640",
@@ -724,36 +664,6 @@
       "status": "landed",
       "international": true,
       "last_provider_update": "2026-12-19T18:52:26.058Z"
-    },
-    {
-      "id": "EZE:8749645",
-      "provider": "tams",
-      "provider_flight_id": "EZE:8749645",
-      "flight_number": "UX041",
-      "airline_name": "AIR EUROPA",
-      "airline_iata": "UX",
-      "airline_icao": null,
-      "provider_status": "ATE",
-      "origin_name": null,
-      "origin_airport_iata": "MAD",
-      "origin_airport_icao": null,
-      "origin_city": null,
-      "origin_country": null,
-      "origin_country_code": "ES",
-      "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-18T11:50:00.000Z",
-      "estimated_arrival": "2026-12-18T11:06:00.000Z",
-      "previous_estimated_arrival": null,
-      "actual_landing_time": null,
-      "actual_arrival_time": "2026-12-18T11:01:00.000Z",
-      "aircraft_registration": "ECNEI",
-      "terminal": "A",
-      "gate": null,
-      "stand": "10",
-      "tams_sap_pax": 337,
-      "status": "landed",
-      "international": true,
-      "last_provider_update": "2026-12-19T08:37:32.962Z"
     },
     {
       "id": "EZE:8749657",
@@ -906,36 +816,6 @@
       "last_provider_update": "2026-12-19T21:51:33.863Z"
     },
     {
-      "id": "EZE:8749675",
-      "provider": "tams",
-      "provider_flight_id": "EZE:8749675",
-      "flight_number": "UC3614",
-      "airline_name": "LATAM CHILE CARGO",
-      "airline_iata": "UC",
-      "airline_icao": null,
-      "provider_status": "ATE",
-      "origin_name": null,
-      "origin_airport_iata": "MVD",
-      "origin_airport_icao": null,
-      "origin_city": null,
-      "origin_country": null,
-      "origin_country_code": "UY",
-      "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-18T07:40:00.000Z",
-      "estimated_arrival": "2026-12-18T10:15:00.000Z",
-      "previous_estimated_arrival": null,
-      "actual_landing_time": null,
-      "actual_arrival_time": "2026-12-18T10:08:00.000Z",
-      "aircraft_registration": "CCBDB",
-      "terminal": "TCA",
-      "gate": null,
-      "stand": "55",
-      "tams_sap_pax": null,
-      "status": "landed",
-      "international": true,
-      "last_provider_update": "2026-12-19T08:37:32.962Z"
-    },
-    {
       "id": "EZE:8749679",
       "provider": "tams",
       "provider_flight_id": "EZE:8749679",
@@ -963,37 +843,7 @@
       "tams_sap_pax": 155,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
-    },
-    {
-      "id": "EZE:8749682",
-      "provider": "tams",
-      "provider_flight_id": "EZE:8749682",
-      "flight_number": "CM0367",
-      "airline_name": "COPA AIRLINES",
-      "airline_iata": "CM",
-      "airline_icao": null,
-      "provider_status": "ATE",
-      "origin_name": null,
-      "origin_airport_iata": "PTY",
-      "origin_airport_icao": null,
-      "origin_city": null,
-      "origin_country": null,
-      "origin_country_code": "PA",
-      "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-18T11:00:00.000Z",
-      "estimated_arrival": "2026-12-18T10:55:00.000Z",
-      "previous_estimated_arrival": null,
-      "actual_landing_time": null,
-      "actual_arrival_time": "2026-12-18T11:09:00.000Z",
-      "aircraft_registration": "HP9904",
-      "terminal": "A",
-      "gate": null,
-      "stand": "02",
-      "tams_sap_pax": 164,
-      "status": "landed",
-      "international": true,
-      "last_provider_update": "2026-12-19T08:37:32.962Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8749683",
@@ -1146,36 +996,6 @@
       "last_provider_update": "2026-12-19T18:52:26.058Z"
     },
     {
-      "id": "EZE:8749696",
-      "provider": "tams",
-      "provider_flight_id": "EZE:8749696",
-      "flight_number": "H21820",
-      "airline_name": "SKY AIRLINE",
-      "airline_iata": "H2",
-      "airline_icao": null,
-      "provider_status": "ATE",
-      "origin_name": null,
-      "origin_airport_iata": "SCL",
-      "origin_airport_icao": null,
-      "origin_city": null,
-      "origin_country": null,
-      "origin_country_code": "CL",
-      "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-18T09:55:00.000Z",
-      "estimated_arrival": "2026-12-18T09:55:00.000Z",
-      "previous_estimated_arrival": null,
-      "actual_landing_time": null,
-      "actual_arrival_time": "2026-12-18T09:44:00.000Z",
-      "aircraft_registration": "CCDBH",
-      "terminal": "A",
-      "gate": null,
-      "stand": "08",
-      "tams_sap_pax": 158,
-      "status": "landed",
-      "international": true,
-      "last_provider_update": "2026-12-19T08:37:32.962Z"
-    },
-    {
       "id": "EZE:8749697",
       "provider": "tams",
       "provider_flight_id": "EZE:8749697",
@@ -1233,7 +1053,7 @@
       "tams_sap_pax": 264,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8749704",
@@ -1296,36 +1116,6 @@
       "last_provider_update": "2026-12-19T18:52:26.058Z"
     },
     {
-      "id": "EZE:8749732",
-      "provider": "tams",
-      "provider_flight_id": "EZE:8749732",
-      "flight_number": "AZ680",
-      "airline_name": "ITA AIRWAYS",
-      "airline_iata": "AZ",
-      "airline_icao": null,
-      "provider_status": "ATE",
-      "origin_name": null,
-      "origin_airport_iata": "FCO",
-      "origin_airport_icao": null,
-      "origin_city": null,
-      "origin_country": null,
-      "origin_country_code": "IT",
-      "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-18T11:50:00.000Z",
-      "estimated_arrival": "2026-12-18T11:54:00.000Z",
-      "previous_estimated_arrival": null,
-      "actual_landing_time": null,
-      "actual_arrival_time": "2026-12-18T11:42:00.000Z",
-      "aircraft_registration": "EIIFE",
-      "terminal": "A",
-      "gate": null,
-      "stand": "12",
-      "tams_sap_pax": 319,
-      "status": "landed",
-      "international": true,
-      "last_provider_update": "2026-12-19T08:37:32.962Z"
-    },
-    {
       "id": "EZE:8749733",
       "provider": "tams",
       "provider_flight_id": "EZE:8749733",
@@ -1354,36 +1144,6 @@
       "status": "landed",
       "international": true,
       "last_provider_update": "2026-12-19T21:51:33.863Z"
-    },
-    {
-      "id": "EZE:8749753",
-      "provider": "tams",
-      "provider_flight_id": "EZE:8749753",
-      "flight_number": "AA931",
-      "airline_name": "AMERICAN AIRLINES",
-      "airline_iata": "AA",
-      "airline_icao": null,
-      "provider_status": "ATE",
-      "origin_name": null,
-      "origin_airport_iata": "MIA",
-      "origin_airport_icao": null,
-      "origin_city": null,
-      "origin_country": null,
-      "origin_country_code": "US",
-      "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-18T10:25:00.000Z",
-      "estimated_arrival": "2026-12-18T10:45:00.000Z",
-      "previous_estimated_arrival": "2026-12-18T10:35:00.000Z",
-      "actual_landing_time": null,
-      "actual_arrival_time": "2026-12-18T10:46:00.000Z",
-      "aircraft_registration": "N754AN",
-      "terminal": "A",
-      "gate": null,
-      "stand": "11",
-      "tams_sap_pax": 255,
-      "status": "landed",
-      "international": true,
-      "last_provider_update": "2026-12-19T08:37:32.962Z"
     },
     {
       "id": "EZE:8749754",
@@ -1446,36 +1206,6 @@
       "last_provider_update": "2026-12-19T08:37:32.962Z"
     },
     {
-      "id": "EZE:8749767",
-      "provider": "tams",
-      "provider_flight_id": "EZE:8749767",
-      "flight_number": "AA983",
-      "airline_name": "AMERICAN AIRLINES",
-      "airline_iata": "AA",
-      "airline_icao": null,
-      "provider_status": "ATE",
-      "origin_name": null,
-      "origin_airport_iata": "MIA",
-      "origin_airport_icao": null,
-      "origin_city": null,
-      "origin_country": null,
-      "origin_country_code": "US",
-      "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-18T11:05:00.000Z",
-      "estimated_arrival": "2026-12-18T12:10:00.000Z",
-      "previous_estimated_arrival": "2026-12-18T12:05:00.000Z",
-      "actual_landing_time": null,
-      "actual_arrival_time": "2026-12-18T12:00:00.000Z",
-      "aircraft_registration": "N819AN",
-      "terminal": "A",
-      "gate": null,
-      "stand": "14",
-      "tams_sap_pax": 216,
-      "status": "landed",
-      "international": true,
-      "last_provider_update": "2026-12-19T08:37:32.962Z"
-    },
-    {
       "id": "EZE:8749768",
       "provider": "tams",
       "provider_flight_id": "EZE:8749768",
@@ -1501,36 +1231,6 @@
       "gate": null,
       "stand": "13",
       "tams_sap_pax": 262,
-      "status": "landed",
-      "international": true,
-      "last_provider_update": "2026-12-19T08:37:32.962Z"
-    },
-    {
-      "id": "EZE:8749770",
-      "provider": "tams",
-      "provider_flight_id": "EZE:8749770",
-      "flight_number": "AA997",
-      "airline_name": "AMERICAN AIRLINES",
-      "airline_iata": "AA",
-      "airline_icao": null,
-      "provider_status": "ATE",
-      "origin_name": null,
-      "origin_airport_iata": "DFW",
-      "origin_airport_icao": null,
-      "origin_city": null,
-      "origin_country": null,
-      "origin_country_code": "US",
-      "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-18T11:45:00.000Z",
-      "estimated_arrival": "2026-12-18T11:05:00.000Z",
-      "previous_estimated_arrival": "2026-12-18T11:00:00.000Z",
-      "actual_landing_time": null,
-      "actual_arrival_time": "2026-12-18T10:54:00.000Z",
-      "aircraft_registration": "N851MK",
-      "terminal": "A",
-      "gate": null,
-      "stand": "11",
-      "tams_sap_pax": 244,
       "status": "landed",
       "international": true,
       "last_provider_update": "2026-12-19T08:37:32.962Z"
@@ -1623,7 +1323,7 @@
       "tams_sap_pax": 246,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8749799",
@@ -1743,7 +1443,7 @@
       "tams_sap_pax": 283,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751128",
@@ -1773,7 +1473,7 @@
       "tams_sap_pax": 149,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751131",
@@ -1803,7 +1503,7 @@
       "tams_sap_pax": 150,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751132",
@@ -1833,7 +1533,7 @@
       "tams_sap_pax": 278,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751133",
@@ -1863,7 +1563,7 @@
       "tams_sap_pax": 150,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751136",
@@ -1893,7 +1593,7 @@
       "tams_sap_pax": 167,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751137",
@@ -1923,7 +1623,7 @@
       "tams_sap_pax": 140,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751138",
@@ -1953,7 +1653,7 @@
       "tams_sap_pax": 122,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751139",
@@ -1983,7 +1683,7 @@
       "tams_sap_pax": 93,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751140",
@@ -2013,7 +1713,7 @@
       "tams_sap_pax": null,
       "status": "cancelled",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751147",
@@ -2043,7 +1743,7 @@
       "tams_sap_pax": 188,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751149",
@@ -2053,7 +1753,7 @@
       "airline_name": "EMIRATES",
       "airline_iata": "EK",
       "airline_icao": null,
-      "provider_status": null,
+      "provider_status": "DEM",
       "origin_name": null,
       "origin_airport_iata": "DXB",
       "origin_airport_icao": null,
@@ -2062,18 +1762,18 @@
       "origin_country_code": "AE",
       "destination_airport_iata": "EZE",
       "scheduled_arrival": "2026-12-20T00:10:00.000Z",
-      "estimated_arrival": null,
+      "estimated_arrival": "2026-12-20T00:32:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
-      "aircraft_registration": null,
+      "aircraft_registration": "A6EGB",
       "terminal": "A",
       "gate": null,
-      "stand": null,
-      "tams_sap_pax": null,
-      "status": null,
+      "stand": "15",
+      "tams_sap_pax": 157,
+      "status": "delayed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751150",
@@ -2103,7 +1803,7 @@
       "tams_sap_pax": 393,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751151",
@@ -2113,7 +1813,7 @@
       "airline_name": "IBERIA",
       "airline_iata": "IB",
       "airline_icao": null,
-      "provider_status": "EST",
+      "provider_status": "ATE",
       "origin_name": null,
       "origin_airport_iata": "MAD",
       "origin_airport_icao": null,
@@ -2125,15 +1825,15 @@
       "estimated_arrival": "2026-12-19T23:58:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
-      "actual_arrival_time": null,
+      "actual_arrival_time": "2026-12-20T00:00:00.000Z",
       "aircraft_registration": "ECNXC",
       "terminal": "A",
       "gate": null,
-      "stand": null,
+      "stand": "08",
       "tams_sap_pax": 414,
-      "status": null,
+      "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751157",
@@ -2163,7 +1863,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751164",
@@ -2193,7 +1893,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751168",
@@ -2223,7 +1923,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751169",
@@ -2253,7 +1953,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751170",
@@ -2263,7 +1963,7 @@
       "airline_name": "ETHIOPIAN AIRLINES",
       "airline_iata": "ET",
       "airline_icao": null,
-      "provider_status": "DEM",
+      "provider_status": "ATE",
       "origin_name": null,
       "origin_airport_iata": "ADD",
       "origin_airport_icao": null,
@@ -2275,15 +1975,15 @@
       "estimated_arrival": "2026-12-20T00:10:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
-      "actual_arrival_time": null,
-      "aircraft_registration": null,
+      "actual_arrival_time": "2026-12-20T00:04:00.000Z",
+      "aircraft_registration": "ETANO",
       "terminal": "A",
       "gate": null,
-      "stand": null,
+      "stand": "16",
       "tams_sap_pax": 171,
-      "status": "delayed",
+      "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751178",
@@ -2293,7 +1993,7 @@
       "airline_name": "AIR FRANCE",
       "airline_iata": "AF",
       "airline_icao": null,
-      "provider_status": "EST",
+      "provider_status": "ATE",
       "origin_name": null,
       "origin_airport_iata": "CDG",
       "origin_airport_icao": null,
@@ -2302,18 +2002,18 @@
       "origin_country_code": "FR",
       "destination_airport_iata": "EZE",
       "scheduled_arrival": "2026-12-19T23:20:00.000Z",
-      "estimated_arrival": "2026-12-19T23:30:00.000Z",
-      "previous_estimated_arrival": null,
+      "estimated_arrival": "2026-12-19T23:58:00.000Z",
+      "previous_estimated_arrival": "2026-12-19T23:30:00.000Z",
       "actual_landing_time": null,
-      "actual_arrival_time": null,
+      "actual_arrival_time": "2026-12-20T00:02:00.000Z",
       "aircraft_registration": "FHTYT",
       "terminal": "A",
       "gate": null,
-      "stand": null,
+      "stand": "11",
       "tams_sap_pax": 327,
-      "status": null,
+      "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751181",
@@ -2323,7 +2023,7 @@
       "airline_name": "ARAJET",
       "airline_iata": "DM",
       "airline_icao": null,
-      "provider_status": null,
+      "provider_status": "EST",
       "origin_name": null,
       "origin_airport_iata": "PUJ",
       "origin_airport_icao": null,
@@ -2332,18 +2032,18 @@
       "origin_country_code": "DO",
       "destination_airport_iata": "EZE",
       "scheduled_arrival": "2026-12-20T01:05:00.000Z",
-      "estimated_arrival": null,
+      "estimated_arrival": "2026-12-20T00:57:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
-      "aircraft_registration": null,
+      "aircraft_registration": "HI1026",
       "terminal": "A",
       "gate": null,
-      "stand": null,
+      "stand": "02",
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751182",
@@ -2373,7 +2073,7 @@
       "tams_sap_pax": 116,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751183",
@@ -2403,7 +2103,7 @@
       "tams_sap_pax": 159,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751185",
@@ -2433,7 +2133,7 @@
       "tams_sap_pax": 126,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751186",
@@ -2463,7 +2163,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751187",
@@ -2493,7 +2193,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751188",
@@ -2523,7 +2223,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751190",
@@ -2553,7 +2253,7 @@
       "tams_sap_pax": 271,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751195",
@@ -2583,7 +2283,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751197",
@@ -2613,7 +2313,7 @@
       "tams_sap_pax": 127,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751198",
@@ -2643,7 +2343,7 @@
       "tams_sap_pax": 364,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751199",
@@ -2673,7 +2373,7 @@
       "tams_sap_pax": 124,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751200",
@@ -2703,7 +2403,7 @@
       "tams_sap_pax": 170,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751201",
@@ -2733,7 +2433,7 @@
       "tams_sap_pax": 152,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751206",
@@ -2763,7 +2463,7 @@
       "tams_sap_pax": 334,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751212",
@@ -2793,7 +2493,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751218",
@@ -2823,7 +2523,7 @@
       "tams_sap_pax": 195,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751220",
@@ -2853,7 +2553,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751223",
@@ -2883,7 +2583,7 @@
       "tams_sap_pax": 232,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751227",
@@ -2913,7 +2613,7 @@
       "tams_sap_pax": 267,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751229",
@@ -2939,11 +2639,11 @@
       "aircraft_registration": "LVKAO",
       "terminal": "A",
       "gate": null,
-      "stand": "77",
+      "stand": "12",
       "tams_sap_pax": 265,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751230",
@@ -2953,7 +2653,7 @@
       "airline_name": "AEROLINEAS ARGENTINAS",
       "airline_iata": "AR",
       "airline_icao": null,
-      "provider_status": "EST",
+      "provider_status": "ATE",
       "origin_name": null,
       "origin_airport_iata": "MIA",
       "origin_airport_icao": null,
@@ -2965,15 +2665,15 @@
       "estimated_arrival": "2026-12-19T22:30:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
-      "actual_arrival_time": null,
+      "actual_arrival_time": "2026-12-19T22:29:00.000Z",
       "aircraft_registration": "LVKAN",
       "terminal": "A",
       "gate": null,
       "stand": "13",
       "tams_sap_pax": 255,
-      "status": null,
+      "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751231",
@@ -2999,11 +2699,11 @@
       "aircraft_registration": "LVKHU",
       "terminal": "A",
       "gate": null,
-      "stand": "12",
+      "stand": "M25",
       "tams_sap_pax": 208,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751232",
@@ -3033,7 +2733,7 @@
       "tams_sap_pax": 233,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751238",
@@ -3063,7 +2763,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751239",
@@ -3093,7 +2793,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751240",
@@ -3123,7 +2823,7 @@
       "tams_sap_pax": 162,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751241",
@@ -3153,7 +2853,7 @@
       "tams_sap_pax": 168,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751242",
@@ -3183,7 +2883,7 @@
       "tams_sap_pax": 150,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751243",
@@ -3209,11 +2909,11 @@
       "aircraft_registration": "B7882",
       "terminal": "A",
       "gate": null,
-      "stand": "05",
+      "stand": "62",
       "tams_sap_pax": 307,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751245",
@@ -3243,7 +2943,7 @@
       "tams_sap_pax": 200,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751246",
@@ -3273,7 +2973,7 @@
       "tams_sap_pax": 202,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751252",
@@ -3303,7 +3003,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751255",
@@ -3333,7 +3033,7 @@
       "tams_sap_pax": 198,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751256",
@@ -3363,7 +3063,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751257",
@@ -3393,7 +3093,7 @@
       "tams_sap_pax": 130,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751258",
@@ -3423,7 +3123,7 @@
       "tams_sap_pax": 127,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751262",
@@ -3453,7 +3153,7 @@
       "tams_sap_pax": 276,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751263",
@@ -3479,11 +3179,11 @@
       "aircraft_registration": "N854NW",
       "terminal": "A",
       "gate": null,
-      "stand": "76",
+      "stand": "03",
       "tams_sap_pax": 221,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751264",
@@ -3513,7 +3213,7 @@
       "tams_sap_pax": 171,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751266",
@@ -3543,7 +3243,7 @@
       "tams_sap_pax": null,
       "status": "cancelled",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751267",
@@ -3573,7 +3273,7 @@
       "tams_sap_pax": 145,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751268",
@@ -3603,7 +3303,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751269",
@@ -3613,7 +3313,7 @@
       "airline_name": "AEROMEXICO",
       "airline_iata": "AM",
       "airline_icao": null,
-      "provider_status": null,
+      "provider_status": "EST",
       "origin_name": null,
       "origin_airport_iata": "MEX",
       "origin_airport_icao": null,
@@ -3622,18 +3322,18 @@
       "origin_country_code": "MX",
       "destination_airport_iata": "EZE",
       "scheduled_arrival": "2026-12-20T00:50:00.000Z",
-      "estimated_arrival": null,
+      "estimated_arrival": "2026-12-20T01:00:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
-      "aircraft_registration": null,
+      "aircraft_registration": "N783AM",
       "terminal": "A",
       "gate": null,
-      "stand": null,
-      "tams_sap_pax": null,
+      "stand": "05",
+      "tams_sap_pax": 232,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751275",
@@ -3663,7 +3363,7 @@
       "tams_sap_pax": 152,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751276",
@@ -3693,7 +3393,7 @@
       "tams_sap_pax": 84,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751303",
@@ -3723,7 +3423,7 @@
       "tams_sap_pax": 319,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751304",
@@ -3733,7 +3433,7 @@
       "airline_name": "ATLAS AIR",
       "airline_iata": null,
       "airline_icao": "GTI",
-      "provider_status": null,
+      "provider_status": "CON",
       "origin_name": null,
       "origin_airport_iata": "MIA",
       "origin_airport_icao": null,
@@ -3753,7 +3453,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751322",
@@ -3783,7 +3483,7 @@
       "tams_sap_pax": 267,
       "status": "delayed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751323",
@@ -3809,11 +3509,11 @@
       "aircraft_registration": "N726AN",
       "terminal": "A",
       "gate": null,
-      "stand": "74",
+      "stand": "09",
       "tams_sap_pax": 233,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751330",
@@ -3843,7 +3543,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751331",
@@ -3873,7 +3573,7 @@
       "tams_sap_pax": 211,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751332",
@@ -3903,7 +3603,7 @@
       "tams_sap_pax": 254,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751334",
@@ -3929,11 +3629,11 @@
       "aircraft_registration": "N848AN",
       "terminal": "A",
       "gate": null,
-      "stand": "35",
+      "stand": "10",
       "tams_sap_pax": 233,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751337",
@@ -3959,11 +3659,11 @@
       "aircraft_registration": "N796UA",
       "terminal": "A",
       "gate": null,
-      "stand": "36",
+      "stand": "14",
       "tams_sap_pax": 275,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751338",
@@ -3993,7 +3693,7 @@
       "tams_sap_pax": 270,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751341",
@@ -4003,7 +3703,7 @@
       "airline_name": "TURKISH AIRLINES",
       "airline_iata": "TK",
       "airline_icao": null,
-      "provider_status": null,
+      "provider_status": "EST",
       "origin_name": null,
       "origin_airport_iata": "IST",
       "origin_airport_icao": null,
@@ -4012,18 +3712,18 @@
       "origin_country_code": "TR",
       "destination_airport_iata": "EZE",
       "scheduled_arrival": "2026-12-20T01:25:00.000Z",
-      "estimated_arrival": null,
+      "estimated_arrival": "2026-12-20T01:20:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
-      "aircraft_registration": null,
+      "aircraft_registration": "TCLHL",
       "terminal": "A",
       "gate": null,
-      "stand": null,
-      "tams_sap_pax": null,
+      "stand": "10",
+      "tams_sap_pax": 260,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751361",
@@ -4053,7 +3753,7 @@
       "tams_sap_pax": 148,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751367",
@@ -4083,7 +3783,7 @@
       "tams_sap_pax": 261,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751368",
@@ -4113,7 +3813,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751370",
@@ -4143,7 +3843,7 @@
       "tams_sap_pax": 157,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8751371",
@@ -4173,7 +3873,7 @@
       "tams_sap_pax": 142,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752436",
@@ -4203,7 +3903,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752438",
@@ -4233,7 +3933,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752441",
@@ -4263,7 +3963,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752442",
@@ -4293,7 +3993,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752443",
@@ -4303,7 +4003,7 @@
       "airline_name": "AVIANCA",
       "airline_iata": "AV",
       "airline_icao": null,
-      "provider_status": null,
+      "provider_status": "EST",
       "origin_name": null,
       "origin_airport_iata": "BOG",
       "origin_airport_icao": null,
@@ -4312,18 +4012,18 @@
       "origin_country_code": "CO",
       "destination_airport_iata": "EZE",
       "scheduled_arrival": "2026-12-20T03:30:00.000Z",
-      "estimated_arrival": null,
+      "estimated_arrival": "2026-12-20T03:24:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
-      "aircraft_registration": null,
+      "aircraft_registration": "HK5367",
       "terminal": "A",
       "gate": null,
       "stand": null,
-      "tams_sap_pax": null,
+      "tams_sap_pax": 157,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752447",
@@ -4353,7 +4053,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752450",
@@ -4383,7 +4083,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752451",
@@ -4413,7 +4113,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752458",
@@ -4443,7 +4143,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752460",
@@ -4453,7 +4153,7 @@
       "airline_name": "IBERIA",
       "airline_iata": "IB",
       "airline_icao": null,
-      "provider_status": null,
+      "provider_status": "EST",
       "origin_name": null,
       "origin_airport_iata": "MAD",
       "origin_airport_icao": null,
@@ -4462,18 +4162,18 @@
       "origin_country_code": "ES",
       "destination_airport_iata": "EZE",
       "scheduled_arrival": "2026-12-20T11:40:00.000Z",
-      "estimated_arrival": null,
+      "estimated_arrival": "2026-12-20T11:32:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
-      "aircraft_registration": null,
+      "aircraft_registration": "ECNBE",
       "terminal": "A",
       "gate": null,
       "stand": null,
-      "tams_sap_pax": null,
+      "tams_sap_pax": 340,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752461",
@@ -4503,7 +4203,37 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
+    },
+    {
+      "id": "EZE:8752463",
+      "provider": "tams",
+      "provider_flight_id": "EZE:8752463",
+      "flight_number": "EK247",
+      "airline_name": "EMIRATES",
+      "airline_iata": "EK",
+      "airline_icao": null,
+      "provider_status": null,
+      "origin_name": null,
+      "origin_airport_iata": "DXB",
+      "origin_airport_icao": null,
+      "origin_city": null,
+      "origin_country": null,
+      "origin_country_code": "AE",
+      "destination_airport_iata": "EZE",
+      "scheduled_arrival": "2026-12-21T00:10:00.000Z",
+      "estimated_arrival": null,
+      "previous_estimated_arrival": null,
+      "actual_landing_time": null,
+      "actual_arrival_time": null,
+      "aircraft_registration": null,
+      "terminal": "A",
+      "gate": null,
+      "stand": null,
+      "tams_sap_pax": null,
+      "status": null,
+      "international": true,
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752465",
@@ -4533,7 +4263,37 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
+    },
+    {
+      "id": "EZE:8752466",
+      "provider": "tams",
+      "provider_flight_id": "EZE:8752466",
+      "flight_number": "IB0107",
+      "airline_name": "IBERIA",
+      "airline_iata": "IB",
+      "airline_icao": null,
+      "provider_status": null,
+      "origin_name": null,
+      "origin_airport_iata": "MAD",
+      "origin_airport_icao": null,
+      "origin_city": null,
+      "origin_country": null,
+      "origin_country_code": "ES",
+      "destination_airport_iata": "EZE",
+      "scheduled_arrival": "2026-12-20T23:55:00.000Z",
+      "estimated_arrival": null,
+      "previous_estimated_arrival": null,
+      "actual_landing_time": null,
+      "actual_arrival_time": null,
+      "aircraft_registration": null,
+      "terminal": "A",
+      "gate": null,
+      "stand": null,
+      "tams_sap_pax": null,
+      "status": null,
+      "international": true,
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752482",
@@ -4563,7 +4323,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752485",
@@ -4593,7 +4353,67 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
+    },
+    {
+      "id": "EZE:8752486",
+      "provider": "tams",
+      "provider_flight_id": "EZE:8752486",
+      "flight_number": "ET506",
+      "airline_name": "ETHIOPIAN AIRLINES",
+      "airline_iata": "ET",
+      "airline_icao": null,
+      "provider_status": null,
+      "origin_name": null,
+      "origin_airport_iata": "ADD",
+      "origin_airport_icao": null,
+      "origin_city": null,
+      "origin_country": null,
+      "origin_country_code": "ET",
+      "destination_airport_iata": "EZE",
+      "scheduled_arrival": "2026-12-20T22:55:00.000Z",
+      "estimated_arrival": null,
+      "previous_estimated_arrival": null,
+      "actual_landing_time": null,
+      "actual_arrival_time": null,
+      "aircraft_registration": null,
+      "terminal": "A",
+      "gate": null,
+      "stand": null,
+      "tams_sap_pax": null,
+      "status": null,
+      "international": true,
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
+    },
+    {
+      "id": "EZE:8752493",
+      "provider": "tams",
+      "provider_flight_id": "EZE:8752493",
+      "flight_number": "AF412",
+      "airline_name": "AIR FRANCE",
+      "airline_iata": "AF",
+      "airline_icao": null,
+      "provider_status": null,
+      "origin_name": null,
+      "origin_airport_iata": "CDG",
+      "origin_airport_icao": null,
+      "origin_city": null,
+      "origin_country": null,
+      "origin_country_code": "FR",
+      "destination_airport_iata": "EZE",
+      "scheduled_arrival": "2026-12-20T23:20:00.000Z",
+      "estimated_arrival": null,
+      "previous_estimated_arrival": null,
+      "actual_landing_time": null,
+      "actual_arrival_time": null,
+      "aircraft_registration": null,
+      "terminal": "A",
+      "gate": null,
+      "stand": null,
+      "tams_sap_pax": null,
+      "status": null,
+      "international": true,
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752496",
@@ -4623,7 +4443,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752497",
@@ -4653,7 +4473,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752499",
@@ -4663,7 +4483,7 @@
       "airline_name": "ARAJET",
       "airline_iata": "DM",
       "airline_icao": null,
-      "provider_status": null,
+      "provider_status": "DEM",
       "origin_name": null,
       "origin_airport_iata": "PUJ",
       "origin_airport_icao": null,
@@ -4672,7 +4492,7 @@
       "origin_country_code": "DO",
       "destination_airport_iata": "EZE",
       "scheduled_arrival": "2026-12-20T04:45:00.000Z",
-      "estimated_arrival": null,
+      "estimated_arrival": "2026-12-20T07:28:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
@@ -4681,9 +4501,9 @@
       "gate": null,
       "stand": null,
       "tams_sap_pax": null,
-      "status": null,
+      "status": "delayed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752500",
@@ -4713,7 +4533,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752502",
@@ -4743,7 +4563,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752505",
@@ -4773,7 +4593,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752506",
@@ -4783,7 +4603,7 @@
       "airline_name": "LUFTHANSA",
       "airline_iata": "LH",
       "airline_icao": null,
-      "provider_status": null,
+      "provider_status": "DEM",
       "origin_name": null,
       "origin_airport_iata": "FRA",
       "origin_airport_icao": null,
@@ -4801,9 +4621,9 @@
       "gate": null,
       "stand": null,
       "tams_sap_pax": null,
-      "status": null,
+      "status": "delayed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752507",
@@ -4833,7 +4653,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752508",
@@ -4863,7 +4683,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752509",
@@ -4893,7 +4713,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752513",
@@ -4903,7 +4723,7 @@
       "airline_name": "AIR EUROPA",
       "airline_iata": "UX",
       "airline_icao": null,
-      "provider_status": null,
+      "provider_status": "EST",
       "origin_name": null,
       "origin_airport_iata": "MAD",
       "origin_airport_icao": null,
@@ -4912,18 +4732,18 @@
       "origin_country_code": "ES",
       "destination_airport_iata": "EZE",
       "scheduled_arrival": "2026-12-20T11:50:00.000Z",
-      "estimated_arrival": null,
+      "estimated_arrival": "2026-12-20T11:48:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
-      "aircraft_registration": null,
+      "aircraft_registration": "ECNFM",
       "terminal": "A",
       "gate": null,
       "stand": null,
-      "tams_sap_pax": null,
+      "tams_sap_pax": 327,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752521",
@@ -4953,7 +4773,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752523",
@@ -4983,7 +4803,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752526",
@@ -5013,13 +4833,43 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752530",
       "provider": "tams",
       "provider_flight_id": "EZE:8752530",
       "flight_number": "AR1133",
+      "airline_name": "AEROLINEAS ARGENTINAS",
+      "airline_iata": "AR",
+      "airline_icao": null,
+      "provider_status": "DEM",
+      "origin_name": null,
+      "origin_airport_iata": "MAD",
+      "origin_airport_icao": null,
+      "origin_city": null,
+      "origin_country": null,
+      "origin_country_code": "ES",
+      "destination_airport_iata": "EZE",
+      "scheduled_arrival": "2026-12-20T07:10:00.000Z",
+      "estimated_arrival": "2026-12-20T07:45:00.000Z",
+      "previous_estimated_arrival": null,
+      "actual_landing_time": null,
+      "actual_arrival_time": null,
+      "aircraft_registration": "LVGKO",
+      "terminal": "A",
+      "gate": null,
+      "stand": null,
+      "tams_sap_pax": 260,
+      "status": "delayed",
+      "international": true,
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
+    },
+    {
+      "id": "EZE:8752531",
+      "provider": "tams",
+      "provider_flight_id": "EZE:8752531",
+      "flight_number": "AR1135",
       "airline_name": "AEROLINEAS ARGENTINAS",
       "airline_iata": "AR",
       "airline_icao": null,
@@ -5031,19 +4881,19 @@
       "origin_country": null,
       "origin_country_code": "ES",
       "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-20T07:10:00.000Z",
+      "scheduled_arrival": "2026-12-20T22:00:00.000Z",
       "estimated_arrival": null,
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
-      "aircraft_registration": "LVGKO",
+      "aircraft_registration": "LVGHQ",
       "terminal": "A",
       "gate": null,
       "stand": null,
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752532",
@@ -5053,7 +4903,7 @@
       "airline_name": "AEROLINEAS ARGENTINAS",
       "airline_iata": "AR",
       "airline_icao": null,
-      "provider_status": null,
+      "provider_status": "DEM",
       "origin_name": null,
       "origin_airport_iata": "FCO",
       "origin_airport_icao": null,
@@ -5062,7 +4912,7 @@
       "origin_country_code": "IT",
       "destination_airport_iata": "EZE",
       "scheduled_arrival": "2026-12-20T07:40:00.000Z",
-      "estimated_arrival": null,
+      "estimated_arrival": "2026-12-20T08:20:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
@@ -5070,16 +4920,46 @@
       "terminal": "A",
       "gate": null,
       "stand": null,
-      "tams_sap_pax": null,
-      "status": null,
+      "tams_sap_pax": 260,
+      "status": "delayed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752535",
       "provider": "tams",
       "provider_flight_id": "EZE:8752535",
       "flight_number": "AR1303",
+      "airline_name": "AEROLINEAS ARGENTINAS",
+      "airline_iata": "AR",
+      "airline_icao": null,
+      "provider_status": "DEM",
+      "origin_name": null,
+      "origin_airport_iata": "MIA",
+      "origin_airport_icao": null,
+      "origin_city": null,
+      "origin_country": null,
+      "origin_country_code": "US",
+      "destination_airport_iata": "EZE",
+      "scheduled_arrival": "2026-12-20T07:30:00.000Z",
+      "estimated_arrival": "2026-12-20T07:51:00.000Z",
+      "previous_estimated_arrival": null,
+      "actual_landing_time": null,
+      "actual_arrival_time": null,
+      "aircraft_registration": "LVGIF",
+      "terminal": "A",
+      "gate": null,
+      "stand": null,
+      "tams_sap_pax": 265,
+      "status": "delayed",
+      "international": true,
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
+    },
+    {
+      "id": "EZE:8752536",
+      "provider": "tams",
+      "provider_flight_id": "EZE:8752536",
+      "flight_number": "AR1305",
       "airline_name": "AEROLINEAS ARGENTINAS",
       "airline_iata": "AR",
       "airline_icao": null,
@@ -5091,19 +4971,19 @@
       "origin_country": null,
       "origin_country_code": "US",
       "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-20T07:30:00.000Z",
+      "scheduled_arrival": "2026-12-20T22:15:00.000Z",
       "estimated_arrival": null,
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
-      "aircraft_registration": "LVGIF",
+      "aircraft_registration": "LVKAN",
       "terminal": "A",
       "gate": null,
       "stand": null,
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752539",
@@ -5133,7 +5013,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752543",
@@ -5163,7 +5043,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752544",
@@ -5193,7 +5073,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752545",
@@ -5223,7 +5103,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752546",
@@ -5253,7 +5133,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752547",
@@ -5263,7 +5143,7 @@
       "airline_name": "AEROLINEAS ARGENTINAS",
       "airline_iata": "AR",
       "airline_icao": null,
-      "provider_status": null,
+      "provider_status": "EST",
       "origin_name": null,
       "origin_airport_iata": "CUN",
       "origin_airport_icao": null,
@@ -5272,7 +5152,7 @@
       "origin_country_code": "MX",
       "destination_airport_iata": "EZE",
       "scheduled_arrival": "2026-12-20T07:40:00.000Z",
-      "estimated_arrival": null,
+      "estimated_arrival": "2026-12-20T07:51:00.000Z",
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
       "actual_arrival_time": null,
@@ -5280,10 +5160,10 @@
       "terminal": "A",
       "gate": null,
       "stand": null,
-      "tams_sap_pax": null,
+      "tams_sap_pax": 250,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752550",
@@ -5313,7 +5193,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752552",
@@ -5343,7 +5223,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752557",
@@ -5373,7 +5253,7 @@
       "tams_sap_pax": 281,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752560",
@@ -5403,7 +5283,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752561",
@@ -5433,7 +5313,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752562",
@@ -5463,7 +5343,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752563",
@@ -5493,7 +5373,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752566",
@@ -5523,7 +5403,7 @@
       "tams_sap_pax": null,
       "status": "cancelled",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752567",
@@ -5553,7 +5433,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752568",
@@ -5583,7 +5463,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752569",
@@ -5613,7 +5493,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752576",
@@ -5643,7 +5523,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752577",
@@ -5673,7 +5553,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752602",
@@ -5703,13 +5583,43 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752603",
       "provider": "tams",
       "provider_flight_id": "EZE:8752603",
       "flight_number": "AZ680",
+      "airline_name": "ITA AIRWAYS",
+      "airline_iata": "AZ",
+      "airline_icao": null,
+      "provider_status": "EST",
+      "origin_name": null,
+      "origin_airport_iata": "FCO",
+      "origin_airport_icao": null,
+      "origin_city": null,
+      "origin_country": null,
+      "origin_country_code": "IT",
+      "destination_airport_iata": "EZE",
+      "scheduled_arrival": "2026-12-20T11:50:00.000Z",
+      "estimated_arrival": "2026-12-20T11:20:00.000Z",
+      "previous_estimated_arrival": null,
+      "actual_landing_time": null,
+      "actual_arrival_time": null,
+      "aircraft_registration": "EIIFD",
+      "terminal": "A",
+      "gate": null,
+      "stand": null,
+      "tams_sap_pax": 318,
+      "status": null,
+      "international": true,
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
+    },
+    {
+      "id": "EZE:8752604",
+      "provider": "tams",
+      "provider_flight_id": "EZE:8752604",
+      "flight_number": "AZ682",
       "airline_name": "ITA AIRWAYS",
       "airline_iata": "AZ",
       "airline_icao": null,
@@ -5721,7 +5631,7 @@
       "origin_country": null,
       "origin_country_code": "IT",
       "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-20T11:50:00.000Z",
+      "scheduled_arrival": "2026-12-20T22:55:00.000Z",
       "estimated_arrival": null,
       "previous_estimated_arrival": null,
       "actual_landing_time": null,
@@ -5733,7 +5643,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752618",
@@ -5763,7 +5673,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752619",
@@ -5793,7 +5703,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752629",
@@ -5823,7 +5733,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752630",
@@ -5853,7 +5763,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752631",
@@ -5883,7 +5793,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752633",
@@ -5913,7 +5823,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752636",
@@ -5943,7 +5853,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752637",
@@ -5973,7 +5883,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752658",
@@ -6003,7 +5913,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752664",
@@ -6033,7 +5943,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752665",
@@ -6063,7 +5973,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8752667",
@@ -6093,7 +6003,7 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8754175",
@@ -6123,7 +6033,7 @@
       "tams_sap_pax": 3,
       "status": "scheduled",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8757174",
@@ -6153,7 +6063,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8757474",
@@ -6181,36 +6091,6 @@
       "gate": null,
       "stand": "37",
       "tams_sap_pax": 4,
-      "status": "landed",
-      "international": true,
-      "last_provider_update": "2026-12-19T08:37:32.962Z"
-    },
-    {
-      "id": "EZE:8758856",
-      "provider": "tams",
-      "provider_flight_id": "EZE:8758856",
-      "flight_number": "DL279",
-      "airline_name": "DELTA AIR LINES",
-      "airline_iata": "DL",
-      "airline_icao": null,
-      "provider_status": "ATE",
-      "origin_name": null,
-      "origin_airport_iata": "ATL",
-      "origin_airport_icao": null,
-      "origin_city": null,
-      "origin_country": null,
-      "origin_country_code": "US",
-      "destination_airport_iata": "EZE",
-      "scheduled_arrival": "2026-12-18T10:30:00.000Z",
-      "estimated_arrival": null,
-      "previous_estimated_arrival": null,
-      "actual_landing_time": null,
-      "actual_arrival_time": "2026-12-18T10:02:00.000Z",
-      "aircraft_registration": "N855NW",
-      "terminal": "A",
-      "gate": null,
-      "stand": "05",
-      "tams_sap_pax": null,
       "status": "landed",
       "international": true,
       "last_provider_update": "2026-12-19T08:37:32.962Z"
@@ -6333,7 +6213,7 @@
       "tams_sap_pax": 252,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8760726",
@@ -6363,7 +6243,7 @@
       "tams_sap_pax": 150,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8760835",
@@ -6393,7 +6273,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8760840",
@@ -6423,7 +6303,7 @@
       "tams_sap_pax": 293,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8760841",
@@ -6453,7 +6333,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8760843",
@@ -6483,7 +6363,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8760910",
@@ -6573,7 +6453,7 @@
       "tams_sap_pax": 60,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8760923",
@@ -6603,7 +6483,7 @@
       "tams_sap_pax": 387,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8760954",
@@ -6633,7 +6513,7 @@
       "tams_sap_pax": 166,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8760976",
@@ -6663,7 +6543,7 @@
       "tams_sap_pax": 80,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8760999",
@@ -6693,7 +6573,7 @@
       "tams_sap_pax": 167,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8761001",
@@ -6723,7 +6603,7 @@
       "tams_sap_pax": null,
       "status": "landed",
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     },
     {
       "id": "EZE:8761965",
@@ -6753,7 +6633,97 @@
       "tams_sap_pax": null,
       "status": null,
       "international": true,
-      "last_provider_update": "2026-12-19T21:51:33.863Z"
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
+    },
+    {
+      "id": "EZE:8762409",
+      "provider": "tams",
+      "provider_flight_id": "EZE:8762409",
+      "flight_number": "VZ4423",
+      "airline_name": "AIRCLASS",
+      "airline_iata": "VZ",
+      "airline_icao": null,
+      "provider_status": null,
+      "origin_name": null,
+      "origin_airport_iata": "MVD",
+      "origin_airport_icao": null,
+      "origin_city": null,
+      "origin_country": null,
+      "origin_country_code": "UY",
+      "destination_airport_iata": "EZE",
+      "scheduled_arrival": "2026-12-20T15:15:00.000Z",
+      "estimated_arrival": null,
+      "previous_estimated_arrival": null,
+      "actual_landing_time": null,
+      "actual_arrival_time": null,
+      "aircraft_registration": "CXLSS",
+      "terminal": "TCA",
+      "gate": null,
+      "stand": null,
+      "tams_sap_pax": null,
+      "status": null,
+      "international": true,
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
+    },
+    {
+      "id": "EZE:8762412",
+      "provider": "tams",
+      "provider_flight_id": "EZE:8762412",
+      "flight_number": "VZ4425",
+      "airline_name": "AIRCLASS",
+      "airline_iata": "VZ",
+      "airline_icao": null,
+      "provider_status": null,
+      "origin_name": null,
+      "origin_airport_iata": "MVD",
+      "origin_airport_icao": null,
+      "origin_city": null,
+      "origin_country": null,
+      "origin_country_code": "UY",
+      "destination_airport_iata": "EZE",
+      "scheduled_arrival": "2026-12-20T15:30:00.000Z",
+      "estimated_arrival": null,
+      "previous_estimated_arrival": null,
+      "actual_landing_time": null,
+      "actual_arrival_time": null,
+      "aircraft_registration": "CXCLD",
+      "terminal": "TCA",
+      "gate": null,
+      "stand": null,
+      "tams_sap_pax": null,
+      "status": null,
+      "international": true,
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
+    },
+    {
+      "id": "EZE:8762414",
+      "provider": "tams",
+      "provider_flight_id": "EZE:8762414",
+      "flight_number": "VZ421",
+      "airline_name": "AIRCLASS",
+      "airline_iata": "VZ",
+      "airline_icao": null,
+      "provider_status": null,
+      "origin_name": null,
+      "origin_airport_iata": "MVD",
+      "origin_airport_icao": null,
+      "origin_city": null,
+      "origin_country": null,
+      "origin_country_code": "UY",
+      "destination_airport_iata": "EZE",
+      "scheduled_arrival": "2026-12-20T19:00:00.000Z",
+      "estimated_arrival": null,
+      "previous_estimated_arrival": null,
+      "actual_landing_time": null,
+      "actual_arrival_time": null,
+      "aircraft_registration": "CXLSS",
+      "terminal": "TCA",
+      "gate": null,
+      "stand": null,
+      "tams_sap_pax": null,
+      "status": null,
+      "international": true,
+      "last_provider_update": "2026-12-20T00:21:17.175Z"
     }
   ]
 }
