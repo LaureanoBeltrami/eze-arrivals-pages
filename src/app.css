@@ -947,8 +947,40 @@
     .footer-divider { padding: 0 6px; }
 }
 
-.visa-disclaimer { margin: auto; color: var(--fids-text); max-width: 520px; width: calc(100% - 40px); }
-.visa-disclaimer::backdrop { background: rgb(8 14 20 / .8); }
-.visa-disclaimer h2 { margin-right: 0; }
-.visa-disclaimer p { line-height: 1.6; }
-.visa-disclaimer .visa-back { display: block; margin: 24px 0 0 auto; }
+.visa-disclaimer {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    box-sizing: border-box;
+    width: calc(100% - 32px);
+    max-width: 520px;
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+    padding: 32px;
+    border: 1px solid #73899c;
+    border-radius: 18px;
+    background: #202d3b;
+    color: #f4f7fa;
+    text-align: center;
+    box-shadow: 0 24px 80px rgb(0 0 0 / .5);
+}
+.visa-disclaimer::backdrop { background: rgb(6 13 22 / .78); backdrop-filter: blur(5px); }
+.visa-disclaimer-icon { display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; margin: 0 auto 18px; border-radius: 50%; background: #b9ddf7; color: #2a6e9e; }
+.visa-disclaimer-eyebrow { margin: 0 0 9px; color: #9bc4e6; font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+.visa-disclaimer h2 { margin: 0; padding-bottom: 24px; border-bottom: 1px solid #667d90; font-size: 30px; font-weight: 750; line-height: 1.2; }
+.visa-disclaimer-body { padding-top: 23px; }
+.visa-disclaimer-official { margin: 0; font-size: 19px; font-weight: 650; line-height: 1.45; }
+.visa-disclaimer-date { display: flex; align-items: center; justify-content: center; gap: 9px; width: fit-content; max-width: 100%; margin: 20px auto; padding: 10px 15px; border-radius: 24px; background: #3a566e; color: #f4f7fa; font-size: 14px; line-height: 1.5; }
+.visa-disclaimer-date svg { flex-shrink: 0; }
+.visa-disclaimer-date strong { white-space: nowrap; }
+.visa-disclaimer-guidance { margin: 0; color: #b5c2cf; font-size: 16px; line-height: 1.6; }
+.visa-disclaimer-accept { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 52px; margin-top: 27px; padding: 12px 20px; border: 1px solid #5583a8; border-radius: 10px; background: #466f94; color: #fff; font: inherit; font-size: 18px; font-weight: 700; cursor: pointer; transition: background .15s; }
+.visa-disclaimer-accept:hover { background: #527fa5; }
+.visa-disclaimer-accept:focus-visible { outline: 3px solid #b9ddf7; outline-offset: 4px; }
+@media (max-width: 480px) {
+    .visa-disclaimer { padding: 26px 20px; }
+    .visa-disclaimer h2 { font-size: 27px; padding-bottom: 20px; }
+    .visa-disclaimer-official { font-size: 17px; }
+    .visa-disclaimer-date { font-size: 13px; padding: 9px 12px; }
+    .visa-disclaimer-guidance { font-size: 15px; }
+}

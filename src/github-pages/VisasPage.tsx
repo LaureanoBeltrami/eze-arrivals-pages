@@ -1,4 +1,4 @@
-import { Search, X } from "lucide-react";
+import { CalendarDays, Check, Info, Search, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import AirportHeader from "../Components/Flights/AirportHeader";
 import { publicAsset } from "../lib/publicAsset";
@@ -43,14 +43,19 @@ export default function VisasPage({ now, onBack, backLabel = "Arribos" }: { now:
                 <div className="board-summary"><span><strong>{String(visas.length).padStart(3, "0")}</strong> países</span><span>Fuente: DNM · Documento de {data?.sourcePages ?? 37} páginas</span></div>
             </section>
         </main>
-        {!noticeAccepted && <dialog ref={noticeRef} className="visa-modal visa-disclaimer" aria-labelledby="visa-notice-title" aria-describedby="visa-notice-description" onCancel={(event) => event.preventDefault()}>
+        {!noticeAccepted && <dialog ref={noticeRef} className="visa-disclaimer" aria-labelledby="visa-notice-title" aria-describedby="visa-notice-description" onCancel={(event) => event.preventDefault()}>
+            <div className="visa-disclaimer-icon" aria-hidden="true"><Info size={32} strokeWidth={1.8} /></div>
+            <p className="visa-disclaimer-eyebrow">Consulta de visas</p>
             <h2 id="visa-notice-title">Aviso importante</h2>
-            <div id="visa-notice-description">
-                <p>Esta no es una página oficial.</p>
-                <p>{sourceDate ? <>El listado de visas está actualizado al día <strong>{sourceDate}</strong>.</> : loadFailed || data ? "No se pudo verificar la fecha del listado de visas." : "Cargando la fecha del listado de visas…"}</p>
-                <p>Ante cualquier duda, verificá la información con un supervisor a cargo.</p>
+            <div id="visa-notice-description" className="visa-disclaimer-body">
+                <p className="visa-disclaimer-official">Esta no es una página oficial.</p>
+                <div className="visa-disclaimer-date" aria-live="polite">
+                    <CalendarDays size={20} aria-hidden="true" />
+                    <span>{sourceDate ? <>Listado actualizado al <strong>{sourceDate}</strong></> : loadFailed || data ? "No se pudo verificar la fecha del listado." : "Cargando la fecha del listado…"}</span>
+                </div>
+                <p className="visa-disclaimer-guidance">Ante cualquier duda, verificá la información con un supervisor a cargo.</p>
             </div>
-            <button className="visa-back" autoFocus onClick={acceptNotice}>Aceptar</button>
+            <button className="visa-disclaimer-accept" autoFocus onClick={acceptNotice}><Check size={23} aria-hidden="true" />Aceptar</button>
         </dialog>}
         {selected && <div className="visa-modal-backdrop" role="presentation" onMouseDown={() => setSelected(null)}><section className="visa-modal" role="dialog" aria-modal="true" aria-labelledby="visa-title" onMouseDown={(event) => event.stopPropagation()}><button className="visa-close" onClick={() => setSelected(null)} aria-label="Cerrar"><X /></button><p className="visa-kicker">{selected.code} · {selected.nationality}</p><h2 id="visa-title">{selected.country}</h2><dl><div><dt>Capital</dt><dd>{selected.capital || "-"}</dd></div><div><dt>Turista</dt><dd>{selected.tourist || "-"}</dd></div><div><dt>Diplomático</dt><dd>{selected.diplomatic || "-"}</dd></div><div><dt>Oficial</dt><dd>{selected.official || "-"}</dd></div></dl>{selected.observationIds.length > 0 && <div className="visa-notes"><h3>Observaciones</h3>{selected.observationIds.map((id) => data?.observations[id] && <article key={id}><h4>{id}</h4>{data.observations[id].split("\n\n").map((paragraph, index) => <p key={index}>{paragraph}</p>)}</article>)}</div>}</section></div>}
     </div>;
