@@ -947,7 +947,7 @@
     .footer-divider { padding: 0 6px; }
 }
 
-.visa-disclaimer { color: var(--fids-text); max-width: 520px; width: calc(100% - 40px); }
+.visa-disclaimer { margin: auto; color: var(--fids-text); max-width: 520px; width: calc(100% - 40px); }
 .visa-disclaimer::backdrop { background: rgb(8 14 20 / .8); }
 .visa-disclaimer h2 { margin-right: 0; }
 .visa-disclaimer p { line-height: 1.6; }
