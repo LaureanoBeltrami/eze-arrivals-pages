@@ -1,5 +1,5 @@
 import { Search, X } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import AirportHeader from "../Components/Flights/AirportHeader";
 import { publicAsset } from "../lib/publicAsset";
 import { visaFlagUrl } from "../lib/visaFlags";
@@ -13,7 +13,18 @@ export default function VisasPage({ now, onBack, backLabel = "Arribos" }: { now:
     const [data, setData] = useState<VisaSource | null>(null);
     const [search, setSearch] = useState("");
     const [selected, setSelected] = useState<Visa | null>(null);
-    useEffect(() => { void fetch(publicAsset("data/visas.json")).then((r) => r.ok ? r.json() : Promise.reject()).then(setData); }, []);
+    const [noticeAccepted, setNoticeAccepted] = useState(false);
+    const [loadFailed, setLoadFailed] = useState(false);
+    const noticeRef = useRef<HTMLDialogElement>(null);
+    const searchRef = useRef<HTMLInputElement>(null);
+    useEffect(() => { noticeRef.current?.showModal(); }, []);
+    const sourceDate = data?.source.match(/\b\d{2}\/\d{2}\/\d{4}\b/)?.[0];
+    const acceptNotice = () => {
+        noticeRef.current?.close();
+        setNoticeAccepted(true);
+        searchRef.current?.focus();
+    };
+    useEffect(() => { void fetch(publicAsset("data/visas.json")).then((r) => r.ok ? r.json() : Promise.reject()).then(setData).catch(() => setLoadFailed(true)); }, []);
     const visas = useMemo(() => (data?.visas ?? []).filter((visa) => compact(`${visa.country} ${visa.nationality} ${visa.code}`).includes(compact(search))).sort((a, b) => a.country.localeCompare(b.country, "es")), [data, search]);
     return <div className="fids-page visas-page">
         <AirportHeader now={now} title="VISAS" subtitle="RÉGIMEN MIGRATORIO" />
@@ -21,7 +32,7 @@ export default function VisasPage({ now, onBack, backLabel = "Arribos" }: { now:
             <section className="arrivals-board" aria-label="Listado de países y régimen de visas">
                 <div className="board-controls visa-controls">
                     <div className="visa-heading"><h2>LISTADO DE PAÍSES Y RÉGIMEN DE VISAS</h2><p>{data?.source ?? "Cargando fuente oficial…"}</p><p role="note">Referencia documental del 19/03/2026. Antes de tomar decisiones migratorias, corroborar vigencia y excepciones en los sistemas y normativa oficiales.</p></div>
-                    <label className="flight-search"><Search size={20} aria-hidden="true" /><input autoFocus value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Buscar país, nacionalidad o código" aria-label="Buscar país, nacionalidad o código" />{search && <button onClick={() => setSearch("")} aria-label="Limpiar búsqueda"><X size={18} /></button>}</label>
+                    <label className="flight-search"><Search size={20} aria-hidden="true" /><input ref={searchRef} value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Buscar país, nacionalidad o código" aria-label="Buscar país, nacionalidad o código" />{search && <button onClick={() => setSearch("")} aria-label="Limpiar búsqueda"><X size={18} /></button>}</label>
                     <button className="visa-back" onClick={onBack}>{backLabel}</button>
                 </div>
                 <div className="table-scroll" tabIndex={0}>
@@ -32,6 +43,15 @@ export default function VisasPage({ now, onBack, backLabel = "Arribos" }: { now:
                 <div className="board-summary"><span><strong>{String(visas.length).padStart(3, "0")}</strong> países</span><span>Fuente: DNM · Documento de {data?.sourcePages ?? 37} páginas</span></div>
             </section>
         </main>
+        {!noticeAccepted && <dialog ref={noticeRef} className="visa-modal visa-disclaimer" aria-labelledby="visa-notice-title" aria-describedby="visa-notice-description" onCancel={(event) => event.preventDefault()}>
+            <h2 id="visa-notice-title">Aviso importante</h2>
+            <div id="visa-notice-description">
+                <p>Esta no es una página oficial.</p>
+                <p>{sourceDate ? <>El listado de visas está actualizado al día <strong>{sourceDate}</strong>.</> : loadFailed || data ? "No se pudo verificar la fecha del listado de visas." : "Cargando la fecha del listado de visas…"}</p>
+                <p>Ante cualquier duda, verificá la información con un supervisor a cargo.</p>
+            </div>
+            <button className="visa-back" autoFocus onClick={acceptNotice}>Aceptar</button>
+        </dialog>}
         {selected && <div className="visa-modal-backdrop" role="presentation" onMouseDown={() => setSelected(null)}><section className="visa-modal" role="dialog" aria-modal="true" aria-labelledby="visa-title" onMouseDown={(event) => event.stopPropagation()}><button className="visa-close" onClick={() => setSelected(null)} aria-label="Cerrar"><X /></button><p className="visa-kicker">{selected.code} · {selected.nationality}</p><h2 id="visa-title">{selected.country}</h2><dl><div><dt>Capital</dt><dd>{selected.capital || "-"}</dd></div><div><dt>Turista</dt><dd>{selected.tourist || "-"}</dd></div><div><dt>Diplomático</dt><dd>{selected.diplomatic || "-"}</dd></div><div><dt>Oficial</dt><dd>{selected.official || "-"}</dd></div></dl>{selected.observationIds.length > 0 && <div className="visa-notes"><h3>Observaciones</h3>{selected.observationIds.map((id) => data?.observations[id] && <article key={id}><h4>{id}</h4>{data.observations[id].split("\n\n").map((paragraph, index) => <p key={index}>{paragraph}</p>)}</article>)}</div>}</section></div>}
     </div>;
 }
